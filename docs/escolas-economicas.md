@@ -4,7 +4,7 @@
 
 > **Propósito.** Concentrar referências teóricas, autores, obras, conceitos e tensões (internas e entre escolas) para servir de base de consulta na resposta a dúvidas econômicas. Nível: acadêmico aprofundado.
 > **Método.** Construído por *autoresearch* iterativo (4 ciclos: auditoria de lacunas → pesquisa → escrita → revisão). O registro de cada ciclo está no **Apêndice A**.
-> **Status:** Iteração 3/4 (tensões e pontes interescolas). Última atualização: 2026-11-20.
+> **Status:** Iteração 4/4 concluída (versão consolidada). Última atualização: 2026-11-20.
 
 ---
 
@@ -39,6 +39,7 @@ Ao responder uma pergunta econômica com base neste arquivo:
 4. **Localizar a raiz do desacordo**: (a) ontologia/método, (b) teoria do valor e da distribuição, (c) fechamento do modelo (o que determina o quê), (d) teoria da moeda, (e) evidência empírica, (f) juízo normativo.
 5. **Indicar o estado da evidência** e onde há convergência inesperada (ex.: "inflação de conflito" hoje aceita por novos keynesianos — §8).
 6. **Citar 2–5 referências** para aprofundamento (obra canônica + literatura recente).
+7. Para perguntas sobre o **Brasil**, começar pelas fichas da §10.2 e conferir o retrato de conjuntura (§10.1), que é datado. Template completo: §10.4.
 
 ### 0.2 Convenções e siglas
 
@@ -288,7 +289,7 @@ Características essenciais: **demanda efetiva no curto e no longo prazo**; **te
 Lavoie (2022, 2ª ed.); Hein (2023); Blecker & Setterfield (2019); Kelton (2020); Tcherneva (2020); **Weber & Wasner (2023, "Sellers' inflation, profits and conflict", *Review of Keynesian Economics*)** — inflação puxada por lucros em setores sistemicamente importantes; macroeconomia ecológica SFC (Dafermos, Nikolaidi & Galanis, 2017, modelo DEFINE); Nikiforos (2020) e o debate da utilização.
 
 #### PK no Brasil
-**Associação Keynesiana Brasileira (AKB)**; fundamentalistas/minskyanos: Fernando Cardim de Carvalho, Luiz Fernando de Paula, Fernando Ferrari Filho, José Luís Oreiro (também novo-desenvolvimentista); sraffianos (IE/UFRJ): Franklin Serrano, Carlos Medeiros, Ricardo Summa, Fabio Freitas; kaleckianos: Mario Possas (também evolucionário), Esther Dweck.
+**Associação Keynesiana Brasileira (AKB**, encontros anuais desde 2008); fundamentalistas/minskyanos: Fernando Cardim de Carvalho, Luiz Fernando de Paula, Fernando Ferrari Filho, José Luís Oreiro (também novo-desenvolvimentista); sraffianos (IE/UFRJ): Franklin Serrano, Carlos Medeiros, Ricardo Summa, Fabio Freitas; kaleckianos: Mario Possas (também evolucionário), Esther Dweck.
 
 ---
 
@@ -880,19 +881,222 @@ Ver §4.4-A e §4.4-B. Dimensão interescolas: **Sraffianos** (Steedman) × **ma
 
 ## 10. Aplicação: como cada escola lê questões concretas
 
-*(A desenvolver na iteração 4: juros altos no Brasil, inflação, dívida pública, desindustrialização, desigualdade, automação/IA, crise climática.)*
+> **Formato de cada ficha:** pergunta → leituras por escola (mecanismo) → onde está o desacordo → evidência/estado → referências. As fichas do Brasil (10.2) remetem às controvérsias gerais da §8.
+
+### 10.1 Quadro institucional e conjuntura brasileira (retrato datado — conferir antes de usar)
+
+| Item | Situação | Observação |
+|---|---|---|
+| **Regime monetário** | Metas de inflação desde 1999 (Decreto 3.088); **meta contínua de 3% (±1,5 p.p.) desde 1º/1/2025**; descumprimento = 6 meses consecutivos fora do intervalo | Autonomia formal do BCB: LC 179/2021 |
+| **Selic** | Pico de **15%** em 2025; ciclo de cortes em 2026; **mantida em 13,75% na reunião de 3–4/11/2026** (decisão unânime, segundo a imprensa) | Retrato de nov/2026 — fontes divergem quanto à trajetória exata; checar comunicados do Copom |
+| **Regime fiscal** | Tripé (1999) → LRF (LC 101/2000) → **teto de gastos (EC 95/2016)** → **arcabouço fiscal (LC 200/2023)**: despesa cresce 70% da variação real da receita, dentro de banda real de 0,6% a 2,5% a.a., com metas de primário e banda de tolerância | EC 126/2022 determinou a substituição do teto |
+| **Crédito direcionado** | TJLP → **TLP** (Lei 13.483/2017, vigente desde 2018) | Debate sobre "meia-entrada" e potência da política monetária |
+| **Política industrial** | **Nova Indústria Brasil** (jan/2024), organizada por missões | Inspiração explícita em abordagens orientadas a missões |
+
+### 10.2 Fichas Brasil
+
+#### B1. Por que os juros reais no Brasil são tão altos?
+| Escola | Explicação |
+|---|---|
+| **NK/mainstream** | Risco fiscal e possibilidade de **dominância fiscal** (Blanchard, 2004, "Fiscal Dominance and Inflation Targeting: Lessons from Brazil"); baixa poupança doméstica; **crédito direcionado** e subsidiado reduz a potência da Selic ("meia-entrada"); **incerteza jurisdicional** (Arida, Bacha & Lara Resende, 2005); histórico inflacionário e indexação elevam o juro necessário para ancorar expectativas; taxa neutra elevada |
+| **PK (fundamentalistas/convencionalistas)** | Juros altos como **convenção** sustentada por instituições e interesses (Bresser-Pereira & Nakano, 2002; Erber, 2011, "convenções de desenvolvimento"); conservadorismo do BCB (Modenesi, 2005); dívida indexada à Selic (**LFTs**) e operações compromissadas criam "moeda remunerada" e enfraquecem/invertem canais de transmissão |
+| **PK sraffianos (IE/UFRJ)** | Juro é variável **distributiva** fixada pela política; o canal efetivo de controle da inflação brasileira tem sido o **câmbio** (apreciação via diferencial de juros), não o hiato (Serrano, 2010, "Juros, câmbio e o sistema de metas de inflação no Brasil", *REP*; Summa) |
+| **Lara Resende (heterodoxia neo-fisheriana/TFNP)** | Juros muito altos elevam o custo da dívida e podem **realimentar** expectativas de inflação via canal fiscal (*Juros, moeda e ortodoxia*, 2017; *Consenso e contrassenso*, 2020) |
+| **Marxista** | Hegemonia da fração **rentista-financeira**; dívida pública como mecanismo de transferência do fundo público aos detentores de riqueza financeira (Paulani, 2008; Bruno et al., 2011 — regime *finance-led*); juro como parte da mais-valia disputada entre frações |
+| **Institucionalista** | NIE: credibilidade e independência do BC reduzem prêmios; OIE: coalizão de interesses e convenções reproduzem o padrão (path dependence de uma economia indexada) |
+| **Estruturalista/PK periférico** | **Hierarquia monetária**: moeda periférica exige prêmio de liquidez/risco (De Conti, Prates & Plihon, 2014); financeirização subordinada e fluxos de carteira (Kaltenbrunner & Painceira, 2015); vulnerabilidade externa e repasse cambial |
+- **Raiz do desacordo:** o juro é (a) preço de equilíbrio poupança-investimento ajustado por risco (NK) ou (b) variável de política/convenção com efeitos distributivos (PK, marxistas)? → §8 C4.
+
+#### B2. O que explica a inflação brasileira?
+| Escola | Explicação |
+|---|---|
+| **NK** | Expectativas + hiato + choques; credibilidade do BC; risco fiscal desancora expectativas; repasse cambial |
+| **PK/estruturalista** | Choques de custo (câmbio, commodities, alimentos, energia); **preços administrados**; indexação residual (salário mínimo, contratos, aluguéis); conflito distributivo |
+| **Inercialista (Plano Real)** | Inflação passada reproduzida por indexação; desindexação coordenada (URV) foi a chave da estabilização de 1994 |
+| **Marxista** | Conflito de classes e frações sobre a renda; dinheiro e crédito como mediadores |
+- **Evidência útil:** peso de alimentos e preços administrados na volatilidade do IPCA; papel do câmbio no ciclo de desinflação de 2003–2007 e nos choques de 2015 e 2021.
+
+#### B3. O Brasil tem um problema fiscal?
+| Escola | Leitura |
+|---|---|
+| **NK/mainstream** | Dívida/PIB alta para economia emergente, juros reais altos e rigidez de gastos (vinculações, previdência) → necessidade de superávits primários e regras críveis |
+| **PK/MMT** | Dívida majoritariamente em moeda doméstica: risco de default técnico é baixo; o custo fiscal é sobretudo **resultado da própria Selic**; austeridade é contraproducente (multiplicadores maiores em recessão: Orair, Gobetti & Siqueira, 2016); restrição relevante é a **externa** e a inflação (Rossi, Dweck & Oliveira, orgs., 2018, *Economia para poucos*) |
+| **Marxista** | Disputa pelo **fundo público** (Oliveira, 1988, "O surgimento do antivalor"; Salvador, 2010; Behring, 2003): regras fiscais protegem o serviço da dívida e comprimem gastos sociais |
+| **Institucionalista** | Qualidade das instituições fiscais; *rent-seeking* e captura do orçamento por grupos organizados (Lisboa & Latif, 2013) |
+| **Estruturalista** | Investimento público como motor do desenvolvimento; planejamento; restrição de divisas |
+
+#### B4. Por que o Brasil se desindustrializou?
+| Escola | Leitura |
+|---|---|
+| **Mainstream** | Parte é **natural** (renda per capita, serviços) e estatística; parte é produtividade baixa e "custo Brasil" (Bonelli & Pessôa, 2010); fenômeno global de **desindustrialização prematura** (Rodrik, 2016) |
+| **Novo-desenvolvimentista/PK** | **Doença holandesa** e sobreapreciação cambial crônica, juros altos (Bresser-Pereira; Oreiro & Feijó, 2010) |
+| **Kaldoriano/Thirlwall** | Perda do "motor" industrial (Kaldor-Verdoorn) agrava a restrição externa |
+| **Estruturalista** | Reprimarização e especialização regressiva (Palma, 2005, fontes da desindustrialização); heterogeneidade estrutural |
+| **Evolucionário** | Sistema de inovação imaturo, baixo P&D empresarial, inserção em cadeias de baixo valor (Albuquerque; Kupfer) |
+| **Marxista (dependência)** | Reforço da posição dependente na divisão internacional do trabalho; renda da terra (commodities) e superexploração |
+| **Institucionalista** | Proteção sem disciplina recíproca (contraste com Coreia: Amsden), captura e ausência de coordenação |
+
+#### B5. Desigualdade no Brasil
+- **Controvérsia Langoni × Fishlow (anos 1970):** Langoni (1973): desigualdade crescente do "milagre" reflete **educação/escassez de qualificação** (forças de mercado) × Fishlow (1972, *AER*), Bacha, Tavares: **arrocho salarial** e política deliberada da ditadura; síntese crítica: Bacha & Taylor (1978).
+- **Anos 2000:** queda da desigualdade medida por pesquisas domiciliares (salário mínimo, Bolsa Família, educação) × dados tributários mostram **topo estável e muito concentrado** (Medeiros, Souza & Castro, 2015; Morgan, 2017; Souza, 2018, *Uma história de desigualdade*).
+- **Leituras:** mainstream (capital humano, focalização); PK/kaleckianos (salário mínimo, wage-led, tributação progressiva); marxista (estrutura de classes, superexploração, financeirização); institucionalista (regimes tributários, poder político); estruturalista (heterogeneidade estrutural, informalidade).
+
+#### B6. Leituras da crise de 2014–2016
+| Escola | Diagnóstico |
+|---|---|
+| **Mainstream** | "Nova Matriz Econômica" (2011–14): intervencionismo, subsídios, controle de preços, deterioração fiscal → choque de oferta e perda de confiança (Barbosa Filho, 2017) |
+| **PK/sraffianos** | Desaceleração da demanda autônoma (investimento público) já em 2011–14 e **austeridade de 2015** aprofundaram a recessão (Serrano & Summa, 2015; Carvalho, 2018, *Valsa brasileira*) |
+| **Kaleckiano-marxista** | *Profit squeeze*: aumento da parcela salarial e queda da lucratividade levaram o empresariado a romper com o pacto (Rugitsky, 2017; Marquetti, Hoff & Miebach, 2020) |
+| **Economia política** | Conflito de classes e fim da coalizão lulista (Singer, 2015; Bastos, 2017) |
+
+#### B7. Grandes controvérsias históricas brasileiras (mapa)
+| Tema | Polos |
+|---|---|
+| **Industrialização nos anos 1930** | Furtado (deslocamento do centro dinâmico, política cafeeira "keynesiana") × Peláez (1972, política ortodoxa) × Versiani & Versiani (1975, industrialização anterior a 1930) × Suzigan (1986) |
+| **II PND (1974–79)** | Castro & Souza (1985: ajuste estrutural bem-sucedido, base das exportações dos anos 1980) × críticos (endividamento externo e crise da dívida) |
+| **Inflação dos anos 1980** | Inercialistas (PUC-Rio, FGV-SP) × monetaristas × estruturalistas; sucessão de planos (Cruzado 1986, Bresser 1987, Verão 1989, Collor 1990–91, Real 1994) |
+| **Pós-Real** | Tripé e abertura (ortodoxia) × crítica da sobrevalorização e dos juros (novo-desenvolvimentismo, PK) × crítica da financeirização (Campinas, marxistas) |
+| **2003–2014** | Boom de commodities e distribuição; social-desenvolvimentismo × novo-desenvolvimentismo × ortodoxia (§7.7) |
+
+### 10.3 Fichas gerais
+
+#### G1. Salário mínimo gera desemprego?
+- **Neoclássico de concorrência perfeita:** sim, acima do equilíbrio.
+- **Mainstream empírico/monopsônio:** efeitos pequenos ou nulos em faixas moderadas (Card & Krueger, 1994; Card, Nobel 2021; Manning, monopsônio).
+- **PK:** eleva demanda (wage-led), reduz desigualdade; efeito-emprego depende do regime.
+- **Marxista:** disputa sobre o valor da força de trabalho; reduz superexploração, mas lucratividade pode reagir (investimento, automação).
+- **Institucionalista:** salário como instituição (Commons); "salário justo"; mercados segmentados.
+- **Estruturalista:** em economias com excedente de mão de obra e informalidade, o mínimo funciona como "farol" para o setor informal.
+
+#### G2. Livre comércio é bom para países em desenvolvimento?
+- **Mainstream:** ganhos de vantagem comparativa (Ricardo; Heckscher-Ohlin), com perdedores a compensar; Rodrik: **trilema da globalização** (2011).
+- **Estruturalismo/Chang:** "chutar a escada" — países ricos se industrializaram com proteção; tese Prebisch-Singer; indústria nascente (Hamilton, List).
+- **PK/Thirlwall:** liberalização sem mudança estrutural aperta a restrição externa.
+- **Marxista:** troca desigual (Emmanuel), transferência de valor, arbitragem global do trabalho (Smith).
+- **Evolucionário:** aprendizado tecnológico exige espaço de política (janelas de oportunidade).
+
+#### G3. O que causa crises financeiras?
+- **NK:** choques + fricções financeiras (acelerador financeiro), corridas bancárias (Diamond & Dybvig, 1983).
+- **PK:** fragilidade endógena (Minsky); ciclo de crédito; "estabilidade é desestabilizadora".
+- **Marxista:** capital fictício descolado da produção de valor; queda da lucratividade ou financeirização.
+- **Austríaco (contraponto):** crédito abaixo da taxa natural.
+- **Institucionalista:** desregulação, *money manager capitalism*, captura regulatória.
+- **Kindleberger (1978, *Manias, Panics and Crashes*):** síntese histórica minskyana.
+
+#### G4. Déficit público "rouba" poupança privada (crowding out)?
+- **NK:** no pleno emprego, sim (juros sobem); no ZLB/recessão, não (multiplicadores > 1).
+- **PK/MMT:** déficit **cria** poupança privada financeira (balanços setoriais); crowding out só via política monetária reativa ou restrição real.
+- **Marxista:** depende de como o gasto afeta a lucratividade; gasto improdutivo pode reduzir a taxa de lucro no longo prazo (leitura TQTL).
+- **Estruturalista:** em periferias, a restrição relevante é de divisas (dois hiatos).
+
+### 10.4 Template de resposta (para dúvidas novas)
+```
+1. Reformular a pergunta em termos de variável explicada e horizonte.
+2. Quadro rápido: [escola] → [mecanismo causal] → [implicação de política].
+3. Raiz do desacordo: ontologia | valor/distribuição | moeda | longo prazo | evidência | normativo.
+4. Evidência: o que os dados sustentam e onde ainda há disputa (citar §8).
+5. Convergências (§8.3), se houver.
+6. Leituras: 1 clássico + 1 manual + 1–2 recentes por escola relevante.
+```
 
 ---
 
 ## 11. Glossário
 
-*(A consolidar na iteração 4.)*
+| Termo | Definição (escola de origem) |
+|---|---|
+| **Animal spirits** | Impulso espontâneo à ação sob incerteza que sustenta o investimento (Keynes, cap. 12) |
+| **Capital fictício** | Títulos que representam direitos sobre rendas futuras, sem valor próprio (Marx, Livro III) |
+| **Causação circular cumulativa** | Processos que se autorreforçam, afastando do equilíbrio (Veblen, Myrdal, Kaldor) |
+| **Centro-periferia** | Estrutura hierárquica da economia mundial com difusão desigual do progresso técnico (Prebisch) |
+| **Composição orgânica do capital** | Relação c/v na medida em que reflete a composição técnica (Marx) |
+| **Convenção** | Regra de formação de expectativas que supõe a continuidade do presente (Keynes; PK; Dequech) |
+| **Custos de transação** | Custos de negociar, monitorar e fazer cumprir contratos (Coase, Williamson) |
+| **Demanda efetiva** | Demanda esperada que determina o nível de produção e emprego (Keynes, Kalecki) |
+| **Dependência** | Condicionamento do desenvolvimento de uma economia pela expansão de outra (Dos Santos; Cardoso & Faletto; Marini) |
+| **Destruição criadora** | Processo pelo qual inovações destroem estruturas antigas (Schumpeter) |
+| **Doença holandesa** | Sobreapreciação cambial causada por recursos naturais que inviabiliza setores manufatureiros eficientes (Corden & Neary; Bresser-Pereira) |
+| **Dominância fiscal** | Situação em que a política fiscal impede a monetária de controlar a inflação (Sargent & Wallace, 1981; Blanchard, 2004) |
+| **Duplo movimento** | Expansão do mercado autorregulado e contramovimento de proteção social (Polanyi) |
+| **Embeddedness (imersão)** | A economia está imersa em relações sociais e instituições (Polanyi; Granovetter) |
+| **Emprego garantido (job guarantee)** | Estado como empregador de última instância a salário fixo (MMT; Minsky) |
+| **Exército industrial de reserva** | Desempregados e subempregados que disciplinam salários (Marx) |
+| **Finanças funcionais** | Política fiscal julgada por seus efeitos (emprego, inflação), não pelo equilíbrio orçamentário (Lerner) |
+| **Fetichismo da mercadoria** | Relações sociais aparecem como relações entre coisas (Marx) |
+| **Financeirização** | Peso crescente de motivos, mercados, atores e instituições financeiras (Epstein; Krippner) |
+| **Grau de monopólio** | Determinantes do markup sobre custos diretos (Kalecki) |
+| **Hábito** | Disposição adquirida a agir de certo modo; base das instituições (Veblen; Hodgson) |
+| **Heterogeneidade estrutural** | Coexistência de setores com produtividades muito distintas (Pinto; CEPAL) |
+| **Hierarquia monetária** | Moedas ordenadas por liquidez internacional; periféricas pagam prêmio (De Conti, Prates & Plihon) |
+| **Histerese** | Efeitos permanentes de choques transitórios (Blanchard & Summers; PK) |
+| **Incerteza fundamental** | Impossibilidade de atribuir probabilidades confiáveis a eventos futuros (Keynes, Knight, Shackle, Davidson) |
+| **Inflação de conflito** | Inflação gerada por reivindicações incompatíveis sobre a renda (Rowthorn; Lorenzoni & Werning) |
+| **Inflação inercial** | Inflação que se reproduz pela indexação à inflação passada (Lopes; Arida & Lara Resende) |
+| **Instituições inclusivas/extrativas** | Regras que distribuem amplamente direitos e oportunidades vs. concentram renda e poder (Acemoglu & Robinson) |
+| **Mais-valia** | Valor produzido pelo trabalhador além do valor de sua força de trabalho (Marx) |
+| **Markup** | Margem sobre custos unitários que define o preço (Kalecki; PK) |
+| **MELT** | Expressão monetária do tempo de trabalho (Nova Interpretação) |
+| **Moeda endógena** | Oferta de moeda determinada pela demanda de crédito (PK) |
+| **NAIRU** | Taxa de desemprego que não acelera a inflação (NK; endógena para PK) |
+| **Path dependence** | Resultado depende da trajetória histórica; lock-in (David; Arthur; North) |
+| **Preferência pela liquidez** | Demanda por ativos líquidos sob incerteza; determina juros (Keynes) |
+| **Reswitching (retorno das técnicas)** | Mesma técnica ótima a taxas de juros baixas e altas (Sraffa; Garegnani) |
+| **Rotinas** | Padrões regulares de comportamento da firma, análogos a genes (Nelson & Winter) |
+| **Superexploração** | Remuneração da força de trabalho abaixo de seu valor como traço estrutural da periferia (Marini) |
+| **Supermultiplicador** | Multiplicador que inclui o investimento induzido; crescimento liderado pelos gastos autônomos (Serrano) |
+| **Taxa natural de juros (r\*)** | Juro real compatível com produto potencial e inflação estável (Wicksell; NK) |
+| **Tecnoestrutura** | Corpo técnico-gerencial que controla a grande empresa (Galbraith) |
+| **Termos de troca** | Preço das exportações / preço das importações (Prebisch-Singer) |
+| **Trabalho abstrato** | Trabalho humano indiferenciado, substância do valor (Marx) |
+| **Wage-led / profit-led** | Regimes em que demanda/crescimento sobem com a parcela salarial / dos lucros (Bhaduri & Marglin) |
 
 ---
 
 ## 12. Bibliografia essencial e fontes institucionais
 
-*(Consolidação na iteração 4; as referências estão distribuídas nas seções acima.)*
+> As referências completas estão distribuídas nas seções. Aqui: **núcleo mínimo por escola** (ordem sugerida de leitura) e fontes para atualização.
+
+### 12.1 Núcleo mínimo por escola
+| Escola | Clássico | Manual/síntese | Recente |
+|---|---|---|---|
+| **Keynes** | *Teoria Geral* (1936); "The General Theory of Employment" (1937) | Carvalho (1992); Skidelsky (biografia, 1983–2000) | — |
+| **NK** | Mankiw & Romer (orgs., 1991) | Woodford (2003); Galí (2015); Carlin & Soskice | Bernanke & Blanchard (2023); Lorenzoni & Werning (2023); Blanchard (2023) |
+| **PK** | Kalecki (1971); Minsky (1986); Sraffa (1960); Kaldor (1966) | **Lavoie (2022)**; Hein (2023); Godley & Lavoie (2007); Blecker & Setterfield (2019) | Weber & Wasner (2023); Kelton (2020) |
+| **Marxista** | *O Capital* I–III; Rubin (1924/28) | Heinrich (2004/2012, introdução); Foley (1986); Harvey (*Limits*, 1982) | Shaikh (2016); Moseley (2016); Saito (2023); Mau (2023) |
+| **OIE** | Veblen (1899); Commons (1934); Polanyi (1944) | Hodgson (2004); Rutherford (1994) | Chang (2002); Hodgson (2019) |
+| **NIE** | Coase (1937; 1960); North (1990); Williamson (1985) | Ménard & Shirley (orgs., *Handbook of New Institutional Economics*, 2005/2008) | Acemoglu & Robinson (2012; 2019); Acemoglu & Johnson (2023) |
+| **Evolucionário** | Schumpeter (1911; 1942); Nelson & Winter (1982) | Dosi et al. (1988); Freeman & Louçã (2001) | Perez (2002); Mazzucato (2013; 2021); Dosi (2023) |
+| **Estruturalismo/Brasil** | Prebisch (1949); Furtado (1959; 1961) | Bielschowsky (org., *Cinquenta anos de pensamento na CEPAL*, 2000); Bielschowsky (*Pensamento econômico brasileiro*, 1988) | Ocampo, Rada & Taylor (2009); Bresser-Pereira, Oreiro & Marconi (2015) |
+
+### 12.2 Obras panorâmicas e de história do pensamento
+- Screpanti & Zamagni, *An Outline of the History of Economic Thought* (2ª ed., 2005).
+- Roncaglia, *The Wealth of Ideas* (2005).
+- King, *A History of Post Keynesian Economics since 1936* (2002).
+- Harcourt & Kriesler (orgs.), *Oxford Handbook of Post-Keynesian Economics* (2013).
+- Brennan, Kristjanson-Gural, Mulder & Olsen (orgs.), *Routledge Handbook of Marxian Economics* (2017).
+- Fine & Saad-Filho, *Marx's 'Capital'* (6ª ed., 2016).
+- Hodgson, *The Evolution of Institutional Economics* (2004).
+- Lee, *A History of Heterodox Economics* (2009).
+- Bielschowsky, *Pensamento econômico brasileiro: o ciclo ideológico do desenvolvimentismo* (1988).
+- Snowdon & Vane, *Modern Macroeconomics: Its Origins, Development and Current State* (2005) — panorama do mainstream e rivais.
+
+### 12.3 Periódicos de referência
+| Escola | Periódicos |
+|---|---|
+| Mainstream/NK | *AER, QJE, JPE, Econometrica, REStud, JME, AEJ: Macro, Brookings Papers* |
+| PK | *Journal of Post Keynesian Economics; Cambridge Journal of Economics; Review of Keynesian Economics; Review of Political Economy; European Journal of Economics and Economic Policies; Metroeconomica* |
+| Marxista | *Review of Radical Political Economics; Capital & Class; Historical Materialism; Science & Society; Monthly Review; New Left Review* |
+| Institucionalista | *Journal of Economic Issues; Journal of Institutional Economics; Journal of Law, Economics & Organization; Socio-Economic Review* |
+| Evolucionário | *Research Policy; Journal of Evolutionary Economics; Industrial and Corporate Change; Structural Change and Economic Dynamics* |
+| Desenvolvimento/estruturalismo | *Revista CEPAL; World Development; Development and Change; Journal of Development Studies* |
+| Brasil | *Revista de Economia Política (Brazilian Journal of Political Economy); Economia e Sociedade (Unicamp); Revista de Economia Contemporânea (UFRJ); Nova Economia (UFMG); Estudos Econômicos (USP); Revista Brasileira de Economia (FGV); Pesquisa e Planejamento Econômico (Ipea); Revista da SEP* |
+
+### 12.4 Centros e associações
+- **PK:** Levy Economics Institute (Bard); UMKC; IPE Berlin (HWR); IMK/FMM (Hans-Böckler); Post Keynesian Economics Society (PKES, Reino Unido); AKB (Brasil, encontros desde 2008).
+- **Marxista:** URPE (EUA); IIPPE; Historical Materialism; SEP (Brasil, fundada em 1996).
+- **Institucionalista/evolucionário:** AFEE/JEI; EAEPE (Europa); WINIR; SIOE; SPRU (Sussex); UNU-MERIT; Santa Fe Institute.
+- **Estruturalismo/desenvolvimento:** CEPAL; IE/Unicamp; IE/UFRJ; Centro Celso Furtado; Centro de Estudos do Novo Desenvolvimentismo (FGV-SP).
+- **Pluralismo:** INET (Institute for New Economic Thinking) e YSI; Exploring Economics; Rethinking Economics.
 
 ---
 
@@ -925,3 +1129,12 @@ Ver §4.4-A e §4.4-B. Dimensão interescolas: **Sraffianos** (Steedman) × **ma
 2. Falta seção de **história econômica brasileira por escola** (Plano Real, tripé, nova matriz, teto, arcabouço) e dos debates entre economistas brasileiros.
 3. §11 glossário e §12 bibliografia ainda vazios.
 4. Revisão de consistência: datas, duplicidades, links internos do sumário.
+
+### Iteração 4 — Brasil, aplicação e consolidação (2026-11-20)
+**Feito:** §10 completa: quadro institucional/conjuntura brasileira datado; **7 fichas Brasil** (juros altos; inflação; questão fiscal; desindustrialização; desigualdade e controvérsia Langoni × Fishlow; crise 2014–16; mapa das controvérsias históricas); **4 fichas gerais** (salário mínimo; livre comércio; crises financeiras; crowding out); template de resposta. §11 glossário (~45 termos). §12 bibliografia: núcleo mínimo por escola, obras panorâmicas, periódicos, centros e associações. Ajustes no protocolo (§0).
+**Verificado por pesquisa:** Selic mantida em 13,75% em 3–4/11/2026 após ciclo de cortes em 2026 (fontes de imprensa; divergência sobre a trajetória exata → registrado como retrato datado); meta contínua de 3% ± 1,5 p.p. desde 1º/1/2025 com critério de 6 meses; SEP fundada em 1996; 1º encontro da AKB em 2008 (Unicamp).
+
+### Revisão final e limitações conhecidas
+1. **Verificação:** referências canônicas foram conferidas contra conhecimento consolidado; itens recentes e factuais (Nobel 2024/2025, edições de 2022–2025, FMI 2023, Acemoglu 2025, conjuntura brasileira) foram conferidos por pesquisa. Algumas datas de teses brasileiras (Tavares, Cardoso de Mello) seguem a convenção "defesa/publicação" e podem variar entre fontes.
+2. **Conjuntura** (§10.1) envelhece rápido: atualizar antes de responder perguntas sobre o presente.
+3. **Lacunas para futuras iterações:** escola austríaca e monetarismo como contrapontos completos; economia feminista e ecológica como seções próprias; pensamento econômico chinês/asiático (Estado desenvolvimentista, "socialismo de mercado"); séries de dados de referência (taxa de lucro, parcela salarial, Selic real) para o Brasil; mais modelos SFC aplicados.
