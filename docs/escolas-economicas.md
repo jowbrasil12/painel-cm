@@ -4,7 +4,7 @@
 
 > **Propósito.** Concentrar referências teóricas, autores, obras, conceitos e tensões (internas e entre escolas) para servir de base de consulta na resposta a dúvidas econômicas. Nível: acadêmico aprofundado.
 > **Método.** Construído por *autoresearch* iterativo (4 ciclos: auditoria de lacunas → pesquisa → escrita → revisão). O registro de cada ciclo está no **Apêndice A**.
-> **Status:** Iteração 2/4 (aprofundamento intraescolas). Última atualização: 2026-11-20.
+> **Status:** Iteração 3/4 (tensões e pontes interescolas). Última atualização: 2026-11-20.
 
 ---
 
@@ -646,48 +646,235 @@ Tavares & Serra ("Além da estagnação", 1971 — contra a tese estagnacionista
 
 ## 8. Tensões e pontes entre as escolas
 
-*(Iteração 1: esboço. Aprofundado nas iterações 3 e 4.)*
+> Como ler: cada controvérsia traz **a questão**, **as posições por escola** (com o mecanismo), **o estado da evidência** e **referências**. Use esta seção como núcleo das respostas comparativas.
 
-### 8.1 Pontes (autores-ponte)
+### 8.1 Pontes (autores e programas que conectam escolas)
+
 | Ponte | Une | Por quê |
 |---|---|---|
-| **Kalecki** | Marx ↔ Keynes | Demanda efetiva derivada dos esquemas de reprodução de Marx; luta de classes e grau de monopólio |
-| **Minsky** | Keynes ↔ Schumpeter ↔ institucionalismo | Aluno de Schumpeter; finanças como lugar da inovação; "stages of capitalism" |
-| **Sraffa** | Clássicos/Marx ↔ PK | Reabilita a teoria clássica do excedente; base da crítica ao capital neoclássico e (Steedman) a Marx |
-| **Regulação/SSA** | Marx ↔ institucionalismo | Acumulação mediada por formas institucionais históricas |
-| **Myrdal / Kaldor** | Institucionalismo ↔ PK | Causação cumulativa |
+| **Kalecki** | Marx ↔ Keynes | Demanda efetiva derivada dos esquemas de reprodução de Marx; luta de classes, grau de monopólio; "aspectos políticos do pleno emprego" (1943): o desemprego como disciplina |
+| **Steindl** | Marx ↔ Kalecki ↔ Monthly Review | Oligopólio → subutilização → estagnação (1952); base de Baran & Sweezy |
+| **Goodwin** | Marx ↔ Keynes ↔ Schumpeter | Ciclo de classes (1967); dinâmica não linear |
+| **Minsky** | Keynes ↔ Schumpeter ↔ institucionalismo (↔ Marx via Crotty) | Aluno de Schumpeter; finanças como lugar da inovação; "estágios" do capitalismo e *money manager capitalism* (1996) |
+| **Sraffa** | Clássicos/Marx ↔ PK | Reabilita a teoria do excedente; base da crítica ao capital neoclássico e (Steedman) à TVT |
+| **Shaikh** | Clássicos/Marx ↔ Keynes | "Teoria clássica da demanda efetiva": demanda governa o curto prazo, lucratividade o longo prazo; concorrência real |
+| **Regulação / SSA** | Marx ↔ institucionalismo | Acumulação mediada por formas institucionais históricas |
+| **Perspectiva dos "modelos de crescimento"** | PK ↔ economia política comparada | Regimes de demanda (consumo endividado × exportador) + coalizões sociais: Baccaro & Pontusson (2016, *Politics & Society*); Baccaro, Blyth & Pontusson (orgs., 2022, *Diminishing Returns*); Hein (2012, regimes do capitalismo dominado pelas finanças) |
+| **Myrdal / Kaldor** | Institucionalismo ↔ PK ↔ estruturalismo | Causação circular cumulativa; retornos crescentes; regiões e centro-periferia |
+| **Polanyi** | Institucionalismo ↔ marxismo | Mercadorias fictícias e duplo movimento (Fraser os integra à crítica marxista) |
+| **Schumpeter** | Marx ↔ evolucionários | *Capitalism, Socialism and Democracy* abre com Marx; dinâmica endógena do capitalismo; crédito |
 | **Furtado** | Estruturalismo ↔ Keynes ↔ institucionalismo | Centro dinâmico, demanda interna, cultura e poder |
-| **Dosi et al. (K+S)** | Evolucionários ↔ PK | Inovação + demanda efetiva em modelos baseados em agentes |
+| **Dosi et al. (modelos K+S)** | Evolucionários ↔ PK | Inovação + demanda efetiva em modelos baseados em agentes |
+| **Complexidade econômica** | Estruturalismo ↔ evolucionários | "O que você exporta importa": Hausmann, Hwang & Rodrik (2007); Hidalgo & Hausmann (2009, *PNAS*) |
+| **Estado desenvolvimentista** | Estruturalismo ↔ institucionalismo | Gerschenkron (1962); Johnson (1982, *MITI and the Japanese Miracle*); Amsden (1989; 2001); Wade (1990); Evans (1995, *Embedded Autonomy*) |
 
-### 8.2 Grandes controvérsias (índice — a desenvolver)
-1. Controvérsia de Cambridge sobre o capital (1953–1970s).
-2. Problema da transformação.
-3. Curva de Phillips, NAIRU e histerese.
-4. Moeda endógena × exógena.
-5. Wage-led × profit-led (teórico e empírico).
-6. MMT e sustentabilidade da dívida.
-7. Inflação 2021–23: demanda × oferta × lucros/conflito.
-8. Estagnação secular: Summers × Steindl/Baran-Sweezy.
-9. Instituições × geografia × capital humano × estrutura produtiva no desenvolvimento.
-10. Financeirização.
+### 8.2 As grandes controvérsias
+
+#### C1. Controvérsia de Cambridge sobre o capital (1953–anos 1970)
+- **Questão:** é possível medir o "capital" como fator agregado independente da distribuição e derivar dele a taxa de lucro como produtividade marginal?
+- **Cambridge (UK) — Robinson, Sraffa, Pasinetti, Garegnani:** não. O valor do capital depende da taxa de lucro (circularidade). **Retorno das técnicas** (*reswitching*) e **reversão do capital**: a mesma técnica pode ser a mais lucrativa a taxas de juros baixas e altas, e a relação capital/trabalho não varia monotonicamente com a taxa de juros.
+- **Cambridge (EUA) — Samuelson, Solow, Levhari:** o "teorema" de Levhari (1965) contra o reswitching foi refutado; **Samuelson (1966, "A summing up", *QJE*)** reconheceu o resultado. Ainda assim, o mainstream manteve a função de produção agregada como **parábola** útil empiricamente.
+- **Implicações:** fragiliza (i) a teoria marginalista da distribuição; (ii) a curva de demanda por trabalho decrescente no salário real; (iii) a relação inversa investimento–juros (Garegnani). Para PK e Sraffianos, é razão para fechar o sistema pela distribuição **exógena** (política monetária, conflito) e a demanda.
+- **Marxistas:** usam o resultado contra o mainstream, mas Steedman usou o mesmo arsenal contra a TVT — fonte de tensão Sraffa × Marx.
+- **Institucionalistas:** capital como **poder/propriedade** (Veblen, "ativos intangíveis"; Nitzan & Bichler, 2009, *Capital as Power*).
+- **Estado atual:** esquecida nos currículos, mas viva na crítica à mensuração (Felipe & McCombie, 2013, *The Aggregate Production Function and the Measurement of Technical Change: 'Not Even Wrong'* — a função agregada "ajusta-se" por ser quase uma identidade contábil) e no debate sobre Piketty (C11).
+- **Referências:** Robinson (1953–54, *RES*); Sraffa (1960); Pasinetti et al. (1966, simpósio *QJE*); Harcourt (1972, *Some Cambridge Controversies in the Theory of Capital*); Cohen & Harcourt (2003, "Whatever happened to the Cambridge capital theory controversies?", *JEP*).
+
+#### C2. Problema da transformação
+Ver §4.4-A e §4.4-B. Dimensão interescolas: **Sraffianos** (Steedman) × **marxistas** sobre a necessidade da TVT; **neoclássicos** (Samuelson) sobre sua redundância; **NI/TSSI** como respostas marxistas.
+
+#### C3. Desemprego, curva de Phillips, NAIRU e histerese
+| Escola | Leitura |
+|---|---|
+| **NK** | Taxa natural/NAIRU determinada pela oferta (instituições do mercado de trabalho, poder de mercado); curva de Phillips vertical no longo prazo; política monetária ancora expectativas; debate atual sobre achatamento e não linearidade |
+| **PK** | NAIRU **endógena** (histerese: capital, qualificações, participação); possível **segmento horizontal** da curva de Phillips (faixa de desemprego sem aceleração da inflação); desemprego como problema de demanda efetiva |
+| **Marxista** | **Exército industrial de reserva** é funcional à acumulação (disciplina salarial); Kalecki (1943): pleno emprego persistente mina a "disciplina nas fábricas" → ciclo político; Goodwin; a "NAIRU" seria uma teoria do conflito de classes disfarçada |
+| **OIE** | Mercados de trabalho **segmentados** e internos (Doeringer & Piore, 1971); salários como instituição |
+| **Estruturalista** | Excedente estrutural de mão de obra (Lewis, 1954); informalidade e subemprego como características estruturais, não cíclicas |
+| **Evolucionário** | Desemprego tecnológico e realocação dependentes do ritmo de difusão e de instituições |
+
+- **Evidência e convergência:** a literatura mainstream sobre **histerese** dá razão a uma tese central PK — recessões têm efeitos **permanentes** sobre o produto (Cerra & Saxena, 2008, *AER*; Blanchard, Cerutti & Summers, 2015; Fatás & Summers, 2018; Yagan, 2019, *JPE*; **Cerra, Fatás & Saxena, 2023, "Hysteresis and Business Cycles", *JEL***).
+- **Texto-ponte:** Stockhammer (2008, "Is the NAIRU theory a monetarist, new Keynesian, post Keynesian or a Marxist theory?", *Metroeconomica*) — mostra que a NAIRU pode ser lida como modelo de conflito distributivo.
+
+#### C4. Moeda endógena × exógena e a determinação dos juros
+| Escola | Leitura |
+|---|---|
+| **Monetarismo** | Base/oferta monetária controlável; teoria quantitativa (Friedman & Schwartz, 1963) |
+| **NK** | Na prática, moeda endógena sob regra de juros; mas juros neutros governados pela **taxa natural** (poupança × investimento, fundos emprestáveis wicksellianos) |
+| **PK** | **Moeda endógena**: crédito cria depósitos; BC fixa a taxa básica; juros são convenção/variável de política e distributiva; *liquidity preference* governa a estrutura a termo; rejeição dos fundos emprestáveis (Kaldor, 1970, "The new monetarism"; Moore, 1988) |
+| **MMT** | Moeda estatal; tributos criam demanda pela moeda; juros como escolha de política; déficits fornecem reservas e ativos financeiros líquidos ao setor privado |
+| **Marxista** | Marx aproxima-se (criticamente) da **Banking School** (Tooke, Fullarton) — lei do refluxo, endogeneidade do crédito; juros como fração da mais-valia, sem "taxa natural"; dinheiro como forma do valor (debate dinheiro-mercadoria, §4.4-B) |
+| **Schumpeteriano** | Crédito bancário *ex nihilo* financia a inovação (antecipa a endogeneidade) |
+| **Austríaco** (contraponto) | Crédito abaixo da taxa natural gera má alocação e ciclo (Mises, Hayek) — compartilha com NK a moldura wickselliana |
+| **OIE / sociologia do dinheiro** | Moeda como relação social e instituição de poder (Ingham, 2004) |
+
+- **Evidência/estado:** reconhecimento por bancos centrais da criação de moeda por empréstimos (McLeay, Radia & Thomas, 2014, BoE; Deutsche Bundesbank, 2017); Werner (2014, teste empírico). **O debate vivo** migrou para a **taxa natural (r\*)**: é um dado real (demografia, produtividade, desigualdade: Holston-Laubach-Williams; Mian-Straub-Sufi) ou um artefato da própria política monetária e do ciclo financeiro (Borio, Disyatat & Rungcharoenkitkul, 2019, BIS; PK)?
+
+#### C5. Distribuição, demanda e crescimento
+- **PK/kaleckianos:** regimes wage-led × profit-led (§3.3); paradoxo dos custos; empiricamente, demanda doméstica tende a ser wage-led e o resultado agregado depende da abertura (Onaran & Galanis, 2014).
+- **Marxistas:** *profit squeeze* e Goodwin — salários altos comprimem lucros e o investimento; ceticismo quanto à "estratégia wage-led" como saída dentro do capitalismo.
+- **NK/mainstream:** distribuição tradicionalmente neutra para a demanda; **convergência recente**: desigualdade reduz demanda e juros neutros via poupança dos ricos (Mian, Straub & Sufi, 2021, "Indebted Demand", *QJE*) e HANK (MPCs heterogêneas).
+- **Estruturalistas brasileiros:** novo-desenvolvimentismo (câmbio/exportações) × social-desenvolvimentismo (salário/mercado interno) é uma versão periférica do debate wage-led × profit-led (§7.7).
+- **Institucionalistas/economia política comparada:** regimes dependem de coalizões e instituições salariais (Baccaro & Pontusson, 2016).
+
+#### C6. MMT, dívida pública e espaço fiscal
+| Escola | Leitura |
+|---|---|
+| **MMT** | Emissor soberano não tem restrição financeira, só real (inflação, recursos); finanças funcionais (Lerner); impostos regulam demanda; **emprego garantido** como âncora de preços |
+| **Outros PK** | Concordam com moeda endógena e finanças funcionais, mas criticam a consolidação Tesouro-BC, a minimização das restrições externas e a **hierarquia monetária**: periféricos têm moedas não demandadas internacionalmente (De Conti, Prates & Plihon, 2014; Kaltenbrunner & Painceira, 2015; Vernengo & Pérez Caldentey, 2020) |
+| **NK** | Blanchard: com r < g, dívida tem custo fiscal baixo e há espaço fiscal, mas o risco de mudança de regime de juros exige prudência; Mankiw (2020): MMT confunde identidades com teoria e subestima inflação; Teoria Fiscal do Nível de Preços: déficits sem respaldo geram inflação |
+| **Marxistas** | MMT trata o Estado como neutro e ignora a produção de valor e a lucratividade; gasto público pode redistribuir mas não criar valor por si (Roberts); crítica com referência à zona do euro (Lapavitsas & Aguila, 2020) |
+| **Institucionalistas** | Lavoie classifica a MMT como "PK institucionalista"; raízes em Knapp, Innes, Commons; o desenho institucional (regras, BC, mercado de títulos) define restrições |
+| **Estruturalistas** | Restrição externa (divisas) domina em periferias: o limite não é a moeda doméstica, mas a moeda-chave |
+
+- **Estado:** o episódio 2021–23 foi usado por ambos os lados (críticos: estímulos fiscais elevaram inflação; defensores: inflação veio de choques de oferta e lucros). Debate sobre o fim do mundo r < g com a alta de juros pós-2022.
+
+#### C7. A inflação de 2021–23
+| Escola/autor | Diagnóstico |
+|---|---|
+| **NK — Bernanke & Blanchard (2023)** | Inicialmente choques de preços setoriais (energia, alimentos, gargalos); mercado de trabalho apertado ganha peso e tende a ser mais persistente |
+| **NK — Benigno & Eggertsson (2023)** | Curva de Phillips não linear: em mercados muito apertados (vagas/desempregados > 1) a inflação acelera |
+| **NK — Lorenzoni & Werning (2023)** | **"Inflation is Conflict"**: inflação como resultado de reivindicações incompatíveis sobre preços relativos — **convergência explícita com Rowthorn (1977)** |
+| **Teoria fiscal (Cochrane)** | Transferências fiscais sem expectativa de superávits futuros |
+| **Summers (2021)** | Alerta precoce: estímulo fiscal excessivo em relação ao hiato |
+| **PK — Weber & Wasner (2023)** | **"Sellers' inflation"**: em setores sistemicamente importantes, choques de custo funcionam como sinal coordenador para elevação de margens; política de preços estratégica (controles seletivos, estoques reguladores) |
+| **PK — conflito (Lavoie, Storm)** | Choques de oferta + conflito distributivo; juros altos combatem a inflação reduzindo salários/emprego, não a causa |
+| **FMI — Hansen, Toscani & Zhou (2023)** | Zona do euro, 2022T1–2023T1: **lucros domésticos ≈ 45%** e **preços de importação ≈ 40%** da variação do deflator do consumo; firmas repassaram mais que o choque de custo nominal |
+| **Marxistas (p.ex., Roberts)** | Ceticismo com a tese da *greedflation* como causa primária; ênfase em choques de oferta e baixo crescimento da produtividade; margens altas como efeito |
+| **Estruturalistas** | Releitura cepalina: **pressões básicas** (energia, alimentos, gargalos) + **mecanismos de propagação** (indexação, conflito) |
+
+- **Estado:** desinflação em 2023–24 sem recessão profunda nos EUA foi lida como reversão de choques de oferta + expectativas ancoradas (vitória parcial da tese "transitória" estendida) ou como efeito do aperto monetário (com defasagens). A **aceitação mainstream do papel do conflito e dos markups** é a principal convergência do período.
+
+#### C8. Estagnação secular
+| Escola | Mecanismo |
+|---|---|
+| **Hansen (1939)** | Fim da fronteira, queda demográfica, oportunidades de investimento insuficientes |
+| **Steindl (1952); Baran & Sweezy (1966)** | Oligopólio → excedente crescente com absorção insuficiente → subutilização e estagnação; "explosão financeira" como válvula (Magdoff & Sweezy, 1987) |
+| **NK — Summers (2014); Eggertsson et al. (2019)** | Excesso de poupança desejada → r\* abaixo do limite inferior → demanda cronicamente fraca |
+| **Mainstream — lado da oferta (Gordon, 2016)** | Esgotamento das grandes invenções; ventos contrários (demografia, educação, desigualdade, dívida) |
+| **Marxistas — Brenner (2006); Roberts (2016)** | Sobrecapacidade manufatureira global e lucratividade baixa → "longa retração"/"Longa Depressão" |
+| **PK — Storm (2017); Hein** | Desigualdade, compressão salarial e financeirização deprimem a demanda; austeridade |
+| **Evolucionários — Perez** | Ponto de virada entre instalação e desdobramento de uma revolução tecnológica exige recomposição institucional |
+| **Institucionalistas — J. K. Galbraith (2014, *The End of Normal*)** | Fim das condições institucionais e de recursos do pós-guerra |
+
+#### C9. Financeirização
+- **Definições:** Epstein (2005): "papel crescente dos motivos, mercados, atores e instituições financeiras"; Krippner (2005; 2011, *Capitalizing on Crisis*): acumulação crescentemente por canais financeiros.
+- **PK:** *shareholder value* reduz investimento (Stockhammer, 2004, *CJE*); regimes **"boom de consumo endividado"** × **"mercantilista exportador"** (Hein, 2012); Minsky: *money manager capitalism* (1996).
+- **Marxistas:** resposta à estagnação (Magdoff & Sweezy, 1987; Foster); restauração do poder de classe financeira no neoliberalismo (Duménil & Lévy, 2004); **expropriação financeira** das famílias (Lapavitsas, 2013); expansões financeiras como "outono" de hegemonias (Arrighi, 1994, *The Long Twentieth Century*).
+- **Regulação:** "regime de crescimento finance-led" (Boyer, 2000, *Economy and Society*; Aglietta).
+- **Periferia — financeirização subordinada:** inserção hierárquica, juros altos e fluxos de carteira voláteis (Kaltenbrunner & Painceira, 2015; Bortz & Kaltenbrunner, 2018; Bonizzi). Brasil: Braga; Paulani; Bruno et al. (2011, *REP*).
+- **Síntese da tensão:** finanças como **causa** (PK, institucionalistas) × **sintoma** de lucratividade/estagnação na produção (marxistas TQTL e Monthly Review).
+
+#### C10. Desenvolvimento: instituições × estrutura produtiva × geografia × dependência
+| Escola | Causa fundamental do (sub)desenvolvimento |
+|---|---|
+| **NIE (AJR)** | Instituições inclusivas × extrativas, moldadas por conjunturas críticas (colonização) |
+| **Mainstream (Solow, Mankiw-Romer-Weil 1992)** | Acumulação de fatores e tecnologia; convergência condicional |
+| **Geografia (Sachs)** | Doença, clima, acesso ao mar |
+| **Capital humano (Glaeser et al., 2004)** | Educação precede instituições |
+| **OIE / Chang** | Instituições e política industrial **coevoluem** com o desenvolvimento; "chutar a escada" |
+| **Estado desenvolvimentista** | Autonomia inserida, disciplina recíproca (Amsden, Wade, Evans) |
+| **Estruturalismo** | Estrutura produtiva, termos de troca, restrição externa, heterogeneidade estrutural |
+| **Dependência marxista** | Transferência de valor e superexploração |
+| **Evolucionários** | Capacidades sociais (Abramovitz, 1986), aprendizado, sistemas nacionais de inovação, janelas de oportunidade |
+| **PK (Thirlwall)** | Crescimento restrito pelo balanço de pagamentos → elasticidades-renda refletem estrutura produtiva |
+| **Complexidade econômica** | Diversificação e sofisticação da pauta (Hidalgo & Hausmann) |
+
+- **Convergência recente:** revalorização da **política industrial** no mainstream (Juhász, Lane & Rodrik, 2023/2024, "The New Economics of Industrial Policy", *Annual Review of Economics*) e no policy (IRA nos EUA, CHIPS Act, Nova Indústria Brasil).
+
+#### C11. Desigualdade: Piketty e seus críticos
+- **Piketty (2013/2014, *O capital no século XXI*):** r > g; β = s/g (relação capital/renda de longo prazo); α = r·β (parcela do capital); tendência à reconcentração patrimonial. Depois: *Capital e ideologia* (2019) — virada para **ideologias e regimes de desigualdade** (aproximação institucionalista).
+- **Crítica mainstream:** Rognlie (2015, *BPEA*): elasticidade de substituição capital–trabalho líquida < 1 contraria o mecanismo; o aumento da parcela do capital concentra-se em **habitação**; Summers: confusão entre retornos brutos e líquidos.
+- **Crítica PK/Cambridge:** "capital" medido a valor de mercado (inclui renda da terra e ativos financeiros) ressuscita a controvérsia do capital; Galbraith (2014, *Dissent*); Rowthorn (2014, *CJE*) sobre a elasticidade e a valoração.
+- **Crítica marxista:** ausência de teoria da exploração e do capital como relação social (Harvey, 2014).
+- **Complementos:** Milanovic (2016, curva do elefante; 2019, *Capitalism, Alone*); Saez & Zucman (2019).
+
+#### C12. Transição ecológica
+| Escola | Leitura |
+|---|---|
+| **Mainstream ambiental** | Externalidade a corrigir por preço do carbono (Nordhaus, DICE; Nobel 2018); Stern (2006) e o debate da taxa de desconto |
+| **PK/ecológica** | Investimento verde liderado pela demanda; modelos SFC ecológicos (Dafermos, Nikolaidi & Galanis, 2017); crítica às funções de dano de Nordhaus (Keen, 2021) |
+| **MMT** | Green New Deal financiado por emissão soberana; restrição é real (recursos) |
+| **Marxistas** | Ruptura metabólica; capital fóssil (Malm); **decrescimento** (Saito; Hickel, 2020, *Less is More*) × crescimento verde ecossocialista (Pollin) |
+| **OIE** | Custos sociais (Kapp); comuns (Ostrom); natureza como mercadoria fictícia (Polanyi) |
+| **Evolucionários** | Transições sociotécnicas — perspectiva multinível (Geels, 2002); "era de ouro verde" (Perez); missões (Mazzucato) |
+| **Estruturalistas** | Centro-periferia na transição: minerais críticos, novo extrativismo ("consenso das commodities", Svampa, 2015), "grande impulso para a sustentabilidade" (CEPAL) |
+
+- **Evidência-chave:** desacoplamento absoluto entre PIB e emissões/material ocorre em alguns países, mas não na escala e velocidade necessárias segundo revisões sistemáticas (Haberl et al., 2020, *Environmental Research Letters*; Hickel & Kallis, 2020, *New Political Economy*) — disputa central entre crescimento verde e decrescimento.
+
+#### C13. Tecnologia, automação e inteligência artificial
+| Escola | Leitura |
+|---|---|
+| **Mainstream (abordagem de tarefas)** | Automação desloca tarefas; novas tarefas reintegram trabalho (Acemoglu & Restrepo, 2018; 2019; 2020); IA: ganhos de PTF **modestos** — ≤ 0,66% em 10 anos (Acemoglu, 2025, *Economic Policy*), mas estudos micro mostram ganhos grandes em tarefas específicas (Brynjolfsson, Li & Raymond, 2025, *QJE*) |
+| **Institucional (Acemoglu & Johnson, 2023)** | A **direção** da tecnologia é escolha política moldada por poder; automação "mais ou menos" (*so-so*) |
+| **Marxistas** | Mais-valia relativa; desqualificação (Braverman, 1974); *general intellect* (Grundrisse); Benanav (2020): baixa demanda por trabalho vem de estagnação/sobrecapacidade, não de automação acelerada; capitalismo de plataforma (Srnicek, 2016); tecnofeudalismo (§4.4-B) |
+| **PK** | Efeito sobre o emprego depende da **demanda**; Kaldor-Verdoorn: produtividade segue a demanda; risco de ganhos de produtividade apropriados como lucros/rendas → demanda fraca |
+| **Evolucionários** | IA como desdobramento do paradigma das TIC ou nova revolução (Perez); destruição criadora e concentração (Aghion et al.) |
+| **Estruturalistas** | Nova clivagem centro-periferia em dados, chips e IA; "colonialismo de dados" (Couldry & Mejias, 2019) |
+| **Veblen** | Tecnologia (instrumental) × negócios (cerimonial/financeiro): plataformas como "sabotagem" pecuniária |
+
+### 8.3 Convergências inesperadas (úteis para respostas equilibradas)
+
+| Tese originalmente heterodoxa | Hoje aceita/discutida no mainstream | Referências |
+|---|---|---|
+| Inflação de conflito (Rowthorn, 1977) | "Inflation is Conflict" | Lorenzoni & Werning (2023) |
+| Moeda endógena (Kaldor, Moore) | Bancos centrais descrevem criação de moeda por empréstimos | McLeay, Radia & Thomas (2014) |
+| Histerese / efeitos permanentes da demanda | Literatura de histerese e "cicatrizes" | Cerra, Fatás & Saxena (2023) |
+| Desigualdade deprime demanda (Kalecki, Steindl) | "Indebted demand"; HANK | Mian, Straub & Sufi (2021); Kaplan, Moll & Violante (2018) |
+| Finanças funcionais (Lerner) / espaço fiscal | r < g e custo fiscal baixo da dívida | Blanchard (2019; 2023) |
+| Grau de monopólio e markups (Kalecki; Baran-Sweezy) | Ascensão do poder de mercado e dos markups | De Loecker, Eeckhout & Unger (2020, *QJE*) |
+| Tecnologia moldada por poder (Veblen, Marx, Braverman) | Direção da tecnologia como escolha | Acemoglu & Johnson (2023) |
+| Política industrial (estruturalismo, Chang) | "Nova economia da política industrial" | Juhász, Lane & Rodrik (2023/2024) |
+| Instabilidade financeira endógena (Minsky) | "Momento Minsky"; macroprudencial | Pós-2008 (BIS, FMI) |
+
+### 8.4 Metodologia, heterodoxia e pluralismo
+- **O que define a heterodoxia?** Lawson (2006, *CJE*): compromisso ontológico com sistemas abertos (e rejeição do dedutivismo matemático como método universal); Lee (2009, *A History of Heterodox Economics*); Dobusch & Kapeller (2012, *JEI*): "pluralismo interessado".
+- **Mainstream não é monolítico:** Colander, Holt & Rosser (2004): "fronteira do mainstream" (complexidade, comportamental, evolucionária) absorve temas heterodoxos.
+- **Sociologia da disciplina:** Fourcade, Ollion & Algan (2015, "The Superiority of Economists", *JEP*).
+- **Movimento estudantil:** carta aberta da ISIPE (2014); Rethinking Economics.
+- **Tensão entre heterodoxos:** unir-se como "oposição ao mainstream" (Lee) × organizar-se por programas positivos (Hodgson, 2019).
 
 ---
 
 ## 9. Matriz comparativa
 
-*(Versão inicial — refinada nas iterações seguintes.)*
+### 9.1 Matriz geral
 
 | Tema | NK | PK | Marxista | OIE | NIE | Evolucionário | Estruturalista |
 |---|---|---|---|---|---|---|---|
-| **Teoria do valor** | Utilidade/escassez | Custo + markup; Sraffa | Trabalho abstrato | Valor social/instrumental | Neoclássica | Não central; rotinas | Custos e estrutura |
+| **Agente / racionalidade** | Otimizador, expectativas racionais (ou comportamental) | Racionalidade procedimental, convenções, incerteza | Classes; agentes como "personificações" do capital | Hábitos, instintos, instituições | Racionalidade limitada + oportunismo | Rotinas, satisficing | Grupos sociais, elites, Estado |
+| **Teoria do valor** | Utilidade/escassez | Custo + markup; Sraffa | Trabalho abstrato | Valor social/instrumental | Neoclássica | Não central | Custos e estrutura |
+| **Firma** | Competição monopolística (preço sobre custo marginal) | Megacorp, markup, preços administrados | Capital individual em concorrência | *Going concern*, tecnoestrutura | Estrutura de governança (custos de transação) | Repositório de rotinas e capacidades | Oligopólios e empresas estatais/multinacionais |
 | **Moeda** | Neutra no LP; juro é instrumento | Endógena, não neutra | Forma-valor; crédito/capital fictício | Instituição | Reduz custos de transação | Crédito financia inovação | Restrição externa (divisas) |
-| **Juros** | Taxa natural (Wicksell) | Convencional/política | Parte da mais-valia | Poder/instituição | — | — | Diferencial externo |
-| **Desemprego** | Rigidez; NAIRU | Demanda efetiva insuficiente | Exército de reserva (funcional) | Instituições do mercado de trabalho | Custos de transação/contratos | Mudança técnica | Heterogeneidade estrutural/subemprego |
-| **Inflação** | Hiato + expectativas | Conflito distributivo e custos | Conflito de classes; dinheiro | Poder de mercado | — | — | Estrutural + propagação |
+| **Juros** | Taxa natural (Wicksell) | Convenção/política; variável distributiva | Fração da mais-valia | Poder/instituição | — | — | Diferencial externo, hierarquia monetária |
+| **Desemprego** | Rigidez; NAIRU | Demanda efetiva; histerese | Exército de reserva (funcional) | Instituições do mercado de trabalho | Contratos | Mudança técnica | Excedente estrutural, informalidade |
+| **Inflação** | Hiato + expectativas | Conflito distributivo e custos | Conflito de classes; dinheiro | Poder de mercado | — | — | Pressões estruturais + propagação; inércia |
 | **Crescimento LP** | Oferta (Solow/endógeno) | Demanda (Kaldor, supermultiplicador) | Acumulação e lucratividade | Evolução institucional | Instituições inclusivas | Inovação e seleção | Mudança estrutural, restrição BP |
-| **Crises** | Choques + fricções | Instabilidade endógena (Minsky) | Contradições endógenas | Business × industry | Falhas de enforcement | Transições de paradigma | Estrangulamento externo |
-| **Estado** | Regras; corrige falhas | Ativo; finanças funcionais | Estado de classe | Constitutivo dos mercados | Garante propriedade/contratos | Empreendedor/missões | Desenvolvimentista |
+| **Crises** | Choques + fricções | Instabilidade endógena (Minsky) | Contradições endógenas (TQTL, realização) | Business × industry | Falhas de enforcement | Transições de paradigma | Estrangulamento externo |
+| **Finanças** | Fricções financeiras | Fragilidade, financeirização | Capital fictício, expropriação | Absentee ownership | Governança corporativa | Capital financeiro × produtivo (Perez) | Financeirização subordinada |
+| **Setor externo** | Paridades, câmbio flexível | Thirlwall, restrição BP | Imperialismo, troca desigual | Hierarquias de poder | Comércio e instituições | Catch-up tecnológico | Centro-periferia, termos de troca |
+| **Política monetária ideal** | Metas de inflação, regra de Taylor | Juro real baixo e estável — regras de Smithin (juro real ≈ 0), Pasinetti ("taxa justa" = crescimento da produtividade), Kansas City (juro nominal ≈ 0, MMT); abordagem *parking-it* (Rochon & Setterfield, 2007); foco em emprego e estabilidade financeira | Ceticismo: política subordinada ao capital | Desenho institucional | Independência do BC (credibilidade) | Financiamento da inovação | Juros e câmbio para o desenvolvimento |
+| **Política fiscal ideal** | Regras; estabilizadores; espaço com r < g | Finanças funcionais; investimento público | Disputa de classe pelo fundo público | Estado como coordenador | Regras e credibilidade | Missões e P&D | Investimento público e planejamento |
+| **Estado** | Corrige falhas | Ativo; socializa investimento | Estado de classe | Constitutivo dos mercados | Garante propriedade/contratos | Empreendedor | Desenvolvimentista |
 | **Método** | Dedutivo, DSGE | Realista, modelos abertos, SFC | Dialético, histórico | Holista, pragmatista | Escolha racional + história | Simulação, apreciativo | Histórico-estrutural |
+
+### 9.2 Matriz fina das vertentes pós-keynesianas
+
+| | Fundamentalistas | Kaleckianos | Sraffianos | Kaldorianos | MMT | Circuitistas |
+|---|---|---|---|---|---|---|
+| **Fechamento** | Preferência pela liquidez + expectativas | Grau de monopólio + demanda | Distribuição exógena (juros) + demanda | Demanda + retornos crescentes | Gasto estatal e tributos | Crédito inicial dos bancos |
+| **Utilização no LP** | Pouco discutido | Endógena | Normal (supermultiplicador) | Endógena/cumulativa | — | — |
+| **Juros** | Convenção, cap. 17 | Exógenos (BC) | Exógenos, determinam distribuição | Exógenos | Escolha de política (até zero) | Custo do crédito |
+| **Formalização** | Baixa (cética) | Alta | Alta | Média | Média (contábil/SFC) | Média |
+| **Ênfase política** | Regulação financeira, controles de capital | Distribuição de renda | Juro real baixo, gastos autônomos | Indústria, exportações | Emprego garantido | Sistema bancário |
+
+### 9.3 Matriz fina das vertentes marxistas
+
+| | TQTL/ortodoxa | Monthly Review | Regulação/SSA | Forma-valor | Analítica | NI |
+|---|---|---|---|---|---|---|
+| **Teoria do valor** | Substancialista (trabalho incorporado) | Excedente | Mediada por instituições | Valor como forma social (dinheiro) | Abandonada | Monetária (MELT) |
+| **Crise** | Lucratividade | Realização/estagnação | Esgotamento do regime | Indeterminada/aberta | Contingente | Lucratividade + financeira |
+| **Empiria** | Séries de taxa de lucro | Excedente e concentração | Periodização histórica | Pouca (filosófica) | Modelos formais | Contas nacionais |
 
 ---
 
@@ -729,3 +916,12 @@ Tavares & Serra ("Além da estagnação", 1971 — contra a tese estagnacionista
 2. Faltam debates transversais recentes: inflação 2021–23 (convergência NK–PK sobre conflito), estagnação secular (Summers × Steindl/Baran-Sweezy × Brenner), financeirização (PK × marxistas × institucionalistas), Piketty e desigualdade, transição ecológica, IA/automação.
 3. Matriz comparativa (§9) não inclui MMT, Sraffianos e Regulação como colunas/nuances.
 4. Faltam "pontes" metodológicas (realismo crítico, pluralismo) e o debate sobre heterodoxia × pluralismo.
+
+### Iteração 3 — Tensões e pontes interescolas (2026-11-20)
+**Feito:** §8 reescrita: 15 pontes (incl. Shaikh, Goodwin, perspectiva dos modelos de crescimento, complexidade econômica, Estado desenvolvimentista); **13 controvérsias** com posições por escola, evidência e referências (C1 capital de Cambridge; C2 transformação; C3 NAIRU/histerese; C4 moeda endógena e r*; C5 distribuição e crescimento; C6 MMT e espaço fiscal; C7 inflação 2021–23; C8 estagnação secular; C9 financeirização; C10 desenvolvimento; C11 Piketty; C12 transição ecológica; C13 IA/automação); §8.3 **convergências inesperadas**; §8.4 metodologia e pluralismo. §9 expandida (15 dimensões) + matrizes finas das vertentes PK e marxistas.
+**Verificado por pesquisa:** FMI (Hansen, Toscani & Zhou, 2023, WP/23/131: lucros ≈ 45% e importações ≈ 40% da alta do deflator do consumo na zona do euro, 2022T1–2023T1); Weber & Wasner (2023); Acemoglu (2025, *Economic Policy* 40(121): ≤ 0,66% de PTF em 10 anos; < 0,53% ajustado); críticas a Piketty (Rognlie 2015: elasticidade líquida e habitação).
+**Auditoria de lacunas (→ iteração 4):**
+1. §10 (aplicação) vazia: construir FAQ "como cada escola responde" com foco no **Brasil** (juros/Selic, inflação e metas, regime fiscal, câmbio, desindustrialização, desigualdade, dependência/commodities).
+2. Falta seção de **história econômica brasileira por escola** (Plano Real, tripé, nova matriz, teto, arcabouço) e dos debates entre economistas brasileiros.
+3. §11 glossário e §12 bibliografia ainda vazios.
+4. Revisão de consistência: datas, duplicidades, links internos do sumário.
