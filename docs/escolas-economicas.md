@@ -1,10 +1,11 @@
 # Base de Conhecimento — Escolas de Pensamento Econômico
 
 **Keynesianas (pós e novas) · Marxistas · Institucionalistas · Evolucionárias/Schumpeterianas · Estruturalismo latino-americano e Brasil**
+**+ Camada técnico-operacional de finanças (juros e inflação · câmbio e risco-país · crédito e ciclo financeiro)**
 
 > **Propósito.** Concentrar referências teóricas, autores, obras, conceitos e tensões (internas e entre escolas) para servir de base de consulta na resposta a dúvidas econômicas. Nível: acadêmico aprofundado.
 > **Método.** Construído por *autoresearch* iterativo (4 ciclos: auditoria de lacunas → pesquisa → escrita → revisão). O registro de cada ciclo está no **Apêndice A**.
-> **Status:** Iteração 4/4 concluída (versão consolidada). Última atualização: 2026-11-20.
+> **Status:** Parte I — 4 iterações concluídas; Parte II (§13, finanças) — passada única. Última atualização: 2026-11-20.
 
 ---
 
@@ -23,6 +24,7 @@
 10. [Aplicação: como cada escola lê questões concretas](#10-aplicação-como-cada-escola-lê-questões-concretas)
 11. [Glossário](#11-glossário)
 12. [Bibliografia essencial e fontes institucionais](#12-bibliografia-essencial-e-fontes-institucionais)
+13. [Camada técnico-operacional de finanças (Brasil com ponte global)](#13-camada-técnico-operacional-de-finanças-brasil-com-ponte-global)
 - [Apêndice A — Log do autoresearch](#apêndice-a--log-do-autoresearch)
 
 ---
@@ -40,6 +42,7 @@ Ao responder uma pergunta econômica com base neste arquivo:
 5. **Indicar o estado da evidência** e onde há convergência inesperada (ex.: "inflação de conflito" hoje aceita por novos keynesianos — §8).
 6. **Citar 2–5 referências** para aprofundamento (obra canônica + literatura recente).
 7. Para perguntas sobre o **Brasil**, começar pelas fichas da §10.2 e conferir o retrato de conjuntura (§10.1), que é datado. Template completo: §10.4.
+8. Para perguntas de **mercado** (curva, inflação implícita, câmbio, crédito): partir da §13.1 (o que cada escola implica para preços), identificar o regime (§13.6) e aplicar os testes discriminantes (§13.7) antes de concluir.
 
 ### 0.2 Convenções e siglas
 
@@ -888,7 +891,7 @@ Ver §4.4-A e §4.4-B. Dimensão interescolas: **Sraffianos** (Steedman) × **ma
 | Item | Situação | Observação |
 |---|---|---|
 | **Regime monetário** | Metas de inflação desde 1999 (Decreto 3.088); **meta contínua de 3% (±1,5 p.p.) desde 1º/1/2025**; descumprimento = 6 meses consecutivos fora do intervalo | Autonomia formal do BCB: LC 179/2021 |
-| **Selic** | Pico de **15%** em 2025; ciclo de cortes em 2026; **mantida em 13,75% na reunião de 3–4/11/2026** (decisão unânime, segundo a imprensa) | Retrato de nov/2026 — fontes divergem quanto à trajetória exata; checar comunicados do Copom |
+| **Selic** | Pico de **15%** em 2025; cinco cortes de 25 bp (mar–set/2026); **mantida em 13,75% na reunião de 3–4/11/2026** (decisão unânime, segundo a imprensa) | Retrato de nov/2026 — fontes divergem quanto à trajetória exata; checar comunicados do Copom |
 | **Regime fiscal** | Tripé (1999) → LRF (LC 101/2000) → **teto de gastos (EC 95/2016)** → **arcabouço fiscal (LC 200/2023)**: despesa cresce 70% da variação real da receita, dentro de banda real de 0,6% a 2,5% a.a., com metas de primário e banda de tolerância | EC 126/2022 determinou a substituição do teto |
 | **Crédito direcionado** | TJLP → **TLP** (Lei 13.483/2017, vigente desde 2018) | Debate sobre "meia-entrada" e potência da política monetária |
 | **Política industrial** | **Nova Indústria Brasil** (jan/2024), organizada por missões | Inspiração explícita em abordagens orientadas a missões |
@@ -1100,6 +1103,319 @@ Ver §4.4-A e §4.4-B. Dimensão interescolas: **Sraffianos** (Steedman) × **ma
 
 ---
 
+## 13. Camada técnico-operacional de finanças (Brasil com ponte global)
+
+> **Escopo:** juros e inflação, câmbio e risco-país, crédito e ciclo financeiro. **Objetivo:** traduzir as teorias da Parte I (§1–§12) em mecanismos de precificação, indicadores, testes discriminantes e implicações de posicionamento por regime.
+> **Caráter:** analítico e educacional. Não é recomendação: qualquer posição depende de mandato, horizonte, restrições, liquidez e orçamento de risco do portfólio (cf. CFA Standard III(C) — *Suitability*).
+> **Ideia central:** as escolas divergem sobretudo no **diagnóstico do mecanismo dominante**. O valor operacional está em (i) saber o que cada escola prevê para preços de mercado, (ii) usar **testes discriminantes** (§13.7) para identificar qual mecanismo está operando e (iii) definir **gatilhos de mudança de visão**.
+
+### 13.1 Da teoria ao preço: o que cada escola implica para a formação de preços
+
+| Escola | O que ancora o preço do dinheiro (juro curto) | Curva de juros | Câmbio | Spread de crédito | Fonte dos prêmios de risco |
+|---|---|---|---|---|---|
+| **NK / finanças mainstream** | r\* + inflação esperada + reação do BC (regra de Taylor) | Expectativas da trajetória do juro curto + prêmio de prazo (modelos afins, sem arbitragem) | UIP + prêmio de risco; PPC no longo prazo | Probabilidade de default × perda (Merton) + prêmio de risco e liquidez | Covariância com o consumo/riqueza marginal (SDF); fricções de intermediação |
+| **Keynes / PK fundamentalista** | Convenção + política do BC | **Preferência pela liquidez**: o juro longo ancora-se numa **convenção** sobre o juro "normal"; o "concurso de beleza" domina a precificação | Ativo financeiro: liquidez relativa e apetite global ao risco | Margens de segurança (Minsky) que encolhem na bonança | Incerteza não probabilizável; mudanças de convenção (saltos) |
+| **PK sraffiano / MMT** | Variável de **política e distribuição** fixada pelo BC | O juro longo segue, sobretudo, o juro curto corrente e o esperado (Akram); o Estado pode fixar a curva (controle da curva) | Dominado por diferencial de juros e fluxos | Resíduo; o BC pode comprimir | Política (o Estado é *price-setter*) |
+| **Minsky** | Política + ciclo de crédito | Inclinação reflete o estágio do ciclo | Fragilidade externa (hedge/especulativo/Ponzi em moeda estrangeira) | **Endógeno ao ciclo**: comprime na bonança, salta na reversão | Erosão endógena das margens de segurança |
+| **Marxista** | **Não há taxa "natural"** (Marx, Livro III, cap. 22): juro é a divisão da mais-valia entre capital monetário e industrial, decidida por relações de força | Capital fictício: preço = renda capitalizada à taxa corrente → descola-se do valor e é "desvalorizado" nas crises | Dinheiro mundial e hierarquia imperial do dólar | Desvalorização do capital fictício quando a lucratividade não sustenta os direitos sobre renda futura | Lucratividade e conflito distributivo |
+| **Institucionalista** | Desenho institucional do BC, regras fiscais e regulação | **Habitat preferido** e segmentação institucional (fundos de pensão, seguradoras, bancos, Tesouro Direto) | Hegemonia do dólar como instituição; *swap lines* do Fed | Regras jurídicas (recuperação judicial, garantias, *covenants*), regulação | Mudanças de regras e de enforcement |
+| **Estruturalista / periferia** | Juro doméstico = juro externo + prêmios (risco-país, moeda, conversibilidade) | Piso dado pelo prêmio de periferia; restrição externa | **Hierarquia monetária**: moeda periférica pró-cíclica; termos de troca | Financiamento externo pró-cíclico; *sudden stops* | Posição na hierarquia monetária |
+
+**Convergências úteis (mainstream ↔ heterodoxia) para precificação:**
+- **Canal de custo da política monetária** (juros elevam custos e preços no curto prazo): Barth & Ramey (2001); Ravenna & Walsh (2006) ↔ tese sraffiana/PK do juro como custo (Pivetti) e o "efeito Wright Patman".
+- **Habitat preferido** (Vayanos & Vila, 2021, *Econometrica*) ↔ segmentação institucional (Culbertson, 1957; Modigliani & Sutch, 1966) ↔ institucionalismo.
+- **Ciclo financeiro global** (Rey, 2013; Miranda-Agrippino & Rey, 2020) ↔ hierarquia monetária PK/estruturalista.
+- **Sentimento de crédito prevê reversões** (López-Salido, Stein & Zakrajšek, 2017, *QJE*) ↔ Minsky.
+- **Boom de crédito prevê crises** (Schularick & Taylor, 2012, *AER*; Mian, Sufi & Verner, 2017, *QJE*) ↔ Minsky/Kindleberger.
+
+---
+
+### 13.2 Juros e inflação
+
+#### 13.2.1 Instrumentos e mecânica no Brasil
+| Instrumento | Mecânica | Uso analítico |
+|---|---|---|
+| **Selic meta / Selic over / CDI** | Meta definida pelo Copom (8 reuniões/ano; ata na terça-feira seguinte); CDI ≈ Selic meta − ~0,10 p.p. | Juro de política; *funding* do sistema |
+| **DI1 (futuro de DI, B3)** | PU = 100.000 / (1 + taxa)^(du/252); vencimentos no 1º dia útil do mês (vértices líquidos: janeiros, "DI1F") | Curva prefixada de referência; **Copom implícito**; hedge e direcional |
+| **LTN** | Prefixado zero-cupom; PU = 1.000 / (1 + taxa)^(du/252) | Curva pré soberana |
+| **NTN-F** | Prefixado com cupom de 10% a.a. (semestral: 1,10^0,5 − 1 = 4,8809%) | Pré longo com cupom |
+| **NTN-B** | IPCA + cupom de 6% a.a. (semestral: 1,06^0,5 − 1 = 2,9563%); PU = VNA projetado × cotação/100 | **Juro real**; inflação implícita (BEI) |
+| **NTN-B Principal** | IPCA zero-cupom | Duration real longa sem reinvestimento |
+| **LFT** | Pós-fixada à Selic; negociada com ágio/deságio (taxa sobre a Selic) | Termômetro de demanda por risco de rolagem do Tesouro |
+| **DAP (futuro de cupom de IPCA, B3)** | Taxa real contra IPCA | Hedge e curva real com liquidez |
+| **Swaps DI × pré, DI × IPCA** | Balcão (B3) | Equivalentes de balcão às curvas pré e real |
+| **Compromissadas do BC** | Enxugamento de liquidez | Parte da "moeda remunerada" (§10.2 B1) |
+
+**Fontes:** B3 (ajustes do DI1, DAP); ANBIMA (taxas indicativas, **projeções do IPCA** usadas no VNA projetado, índices IMA-B, IMA-S, IRF-M); Tesouro (leilões, **PAF**, **RMD**); BCB (**Focus** às segundas, **RPM** trimestral — substituiu o Relatório de Inflação em 2025 —, atas, SGS); IBGE (IPCA, IPCA-15).
+
+#### 13.2.2 Fórmulas operacionais
+```
+[1] Taxa a termo entre vértices (convenção 252 du)
+    1 + f(1,2) = [ (1+r2)^(du2/252) / (1+r1)^(du1/252) ]^(252/(du2−du1))
+
+[2] Copom implícito
+    forward do CDI entre reuniões consecutivas k−1 e k:  f_k
+    variação implícita da Selic na reunião k ≈ f_k − f_{k−1}   (ajustar ~0,10 p.p. CDI vs meta e o prêmio de prazo,
+                                                                 que é não desprezível já nos primeiros vértices)
+
+[3] DV01 de um DI1 (R$ por contrato, por 1 bp)
+    DV01 ≈ PU · (du/252) / (1 + taxa) · 0,0001        duration modificada = (du/252)/(1+taxa)
+
+[4] Inflação implícita (breakeven) — vencimentos/durations casados
+    BEI = (1 + y_pré) / (1 + y_real) − 1
+    BEI = E[π] + prêmio de risco inflacionário − prêmio de liquidez relativo da NTN-B (+ convexidade)
+
+[5] Juro real ex ante (curto)
+    r_ex-ante = (1 + DI 1 ano) / (1 + π^e_12m Focus) − 1     (alternativa: NTN-B curta ajustada à sazonalidade do IPCA)
+
+[6] Decomposição da taxa longa
+    y(n) = média esperada do juro curto em n + prêmio de prazo(n)
+    (EUA: prêmio de prazo ACM, NY Fed — Adrian, Crump & Moench, 2013; Brasil: estimativas do BCB e acadêmicas)
+
+[7] Carry e roll-down de uma posição recebida em pré (horizonte h)
+    carry ≈ (taxa travada − CDI realizado) · h
+    roll-down ≈ [y(T) − y(T−h)] · duration modificada
+```
+
+#### 13.2.3 Teorias da estrutura a termo por escola
+| Teoria | Escola | Tese | Implicação operacional |
+|---|---|---|---|
+| **Expectativas + prêmio de prazo** | Mainstream/NK | Curva = trajetória esperada + prêmio tempo-variável; fatores de forward preveem excesso de retorno (Cochrane & Piazzesi, 2005) | Modelar o prêmio separadamente da trajetória do Copom; *carry* sistemático tem justificativa |
+| **Preferência pela liquidez / convenção** | Keynes/PK | Juro longo resiste a cair abaixo do "normal" convencional; **saltos de convenção** | Choques de narrativa (fiscal, político) movem o longo de forma desproporcional; ancoragem é frágil |
+| **Juro longo segue o curto** | PK (Akram & Das, Levy Institute) | Rendimentos soberanos em moeda própria são explicados sobretudo pela taxa de política corrente e esperada | Em moeda soberana, o BC tem mais controle do longo do que sugere o "prêmio fiscal" |
+| **Habitat preferido / segmentação** | Institucionalista + Vayanos-Vila | Demanda institucional por prazos específicos (previdência por NTN-B longa; bancos no curto) afeta preços | Mudanças regulatórias e de alocação (fundos, previdência, Tesouro Direto) e a oferta do Tesouro (PAF) movem a curva |
+| **Controle da curva / juro como escolha** | MMT | O Estado pode fixar a curva; "taxa natural é zero" (Mosler) | Leitura de cenários de repressão financeira e de controle da curva (YCC) |
+| **Capital fictício** | Marxista | Preço do título = renda capitalizada; prêmio reflete disputa pela renda e a lucratividade | Atenção à dinâmica distributiva (lucros × salários × juros) e à desvalorização em crises |
+| **Prêmio de periferia** | Estruturalista/PK periférico | y_BR(n) ≈ y_US(n) + risco-país + prêmio de moeda + expectativa de depreciação | Separar componentes globais e idiossincráticos (§13.5, §13.7) |
+
+#### 13.2.4 Lendo o Copom (e o regime de metas contínuas) por escola
+- **Função de reação NK/BCB:** Selic ≈ r\* + π^e + φ·(π^e_horizonte − meta) + γ·hiato. O BCB usa um **modelo semiestrutural de pequeno porte** (IS, Phillips, regra de juros, paridade descoberta), com **horizonte relevante de ~6 trimestres** à frente e meta contínua de 3% (§10.1). Comunicação e *forward guidance* importam (ex.: dez/2024, alta de 100 bp com sinalização de mais duas altas de mesma magnitude).
+- **Leitura PK/sraffiana:** a eficácia vem sobretudo do **canal cambial** (diferencial de juros → apreciação → bens comercializáveis), não do hiato; o canal crédito/demanda é atenuado por **crédito direcionado (~42% do saldo em fev/2025, cálculo sobre dados do BCB)**, por dívida pública pós-fixada (**LFT**, efeito riqueza positivo da alta de juros) e por preços administrados. Custo: juro real alto por longo período, com efeito distributivo e fiscal.
+- **Leitura heterodoxa neo-fisheriana/TFNP (Lara Resende; Cochrane, em chave mainstream):** juros muito altos elevam o déficit nominal e podem realimentar a inflação via canal fiscal (risco de inverter o sinal da política).
+- **Leitura marxista/kaleckiana:** juro alto preserva a renda rentista e disciplina salários (Kalecki, 1943); o BC opera dentro de um bloco de poder.
+- **Leitura institucionalista:** credibilidade como ativo institucional (LC 179/2021, meta contínua); a troca de diretoria e a governança do CMN entram no prêmio.
+- **Checklist pós-Copom:** (1) surpresa vs DI1 e vs Focus; (2) mudança de inclinação (*flattening* = credibilidade; *bear steepening* = prêmio); (3) BEI curto vs longo; (4) reação do BRL vs pares (§13.7); (5) linguagem do balanço de riscos e do horizonte relevante.
+
+#### 13.2.5 Inflação brasileira para o investidor: decomposição útil
+| Bloco | Drivers dominantes | Escola que melhor descreve | Sinal de mercado |
+|---|---|---|---|
+| **Alimentos** | Clima, safra, commodities, câmbio | Estruturalista (pressões básicas) | DAP/NTN-B curtas; sazonalidade |
+| **Industriais** | Câmbio, commodities, custos, markups | PK (custos + conflito); repasse cambial | BRL e curva curta |
+| **Serviços (subjacentes)** | Mercado de trabalho, inércia/indexação | NK (hiato) + inercialista | Teste de canal de demanda (§13.7) |
+| **Administrados** | Decisões de governo e reguladores, petróleo/energia | Institucionalista | Choques discretos; política de preços da Petrobras |
+| **Expectativas** | Credibilidade, fiscal, câmbio | NK / convencionalista PK | Focus de horizontes longos; BEI longo |
+
+**Armadilhas:** (i) tratar BEI como expectativa pura (há prêmio de risco e de liquidez); (ii) ignorar a **sazonalidade do IPCA** e o VNA projetado nas NTN-B curtas; (iii) ler o DI1 como "expectativa do Copom" sem descontar o prêmio de prazo; (iv) comparar NTN-B e pré com durations diferentes.
+
+---
+
+### 13.3 Câmbio e risco-país
+
+#### 13.3.1 Instrumentos e mecânica
+| Instrumento | Mecânica | Uso |
+|---|---|---|
+| **Dólar à vista / PTAX** | PTAX: taxa média do BCB (referência de liquidação) | Spot e fixings |
+| **DOL / WDO (B3)** | Futuro cheio (US$ 50 mil) e mini (US$ 10 mil) | Liquidez onshore principal |
+| **DDI / FRC (cupom cambial)** | Taxa em dólar onshore (linear, 360 dias corridos); FRC = FRA de cupom | Custo do dólar onshore; estresse de liquidez em dólar |
+| **NDF offshore** | Liquidado em dólar, sem entrega de reais | Posicionamento de não residentes |
+| **Swaps cambiais do BCB** | Oferta de hedge sem gastar reservas; leilões de linha (com recompra) e venda à vista | Instrumentos de intervenção |
+| **CDS 5 anos Brasil / EMBI (spread)** | Risco soberano em dólar | Separar risco de crédito do risco de moeda |
+
+#### 13.3.2 Paridades e fórmulas
+```
+[1] Paridade coberta onshore (DI exponencial 252 du; cupom linear 360 dc)
+    F = S · (1+DI)^(du/252) / (1 + cupom · dc/360)
+    cupom = [ (S/F) · (1+DI)^(du/252) − 1 ] · 360/dc
+    cupom "sujo" (PTAX do dia anterior) × "limpo" (spot); cupom − SOFR ≈ prêmio de conversibilidade/escassez de dólar onshore
+
+[2] Paridade descoberta com prêmio
+    E_t[Δs_{t+1}] = (i_t − i*_t) − ρ_t        s = log(R$/US$); ρ = prêmio de risco cambial
+    "puzzle do prêmio a termo" (Fama, 1984): moedas de juro alto tendem a não depreciar o previsto → retorno de carry
+
+[3] Retorno de carry (comprado em BRL, sem hedge)
+    R ≈ (i_BR − i_US) − Δs ;   métrica de atratividade: carry / volatilidade implícita
+    risco de cauda: "sobe de escada, desce de elevador" (Brunnermeier, Nagel & Pedersen, 2008)
+
+[4] Decomposição do diferencial de juros
+    i_BR(n) − i_US(n) ≈ CDS(n) [risco soberano/conversibilidade] + prêmio de moeda + depreciação esperada
+```
+
+#### 13.3.3 Teorias da taxa de câmbio por escola
+| Escola | Tese | Referências | Implicação operacional |
+|---|---|---|---|
+| **Mainstream** | Modelos monetários e PPC no longo prazo; no curto prazo, **desconexão** (passeio aleatório difícil de bater) | Meese & Rogoff (1983); Rogoff (1996, "PPP puzzle"); Obstfeld & Rogoff (2000) | Humildade preditiva; foco em prêmio de risco e carry |
+| **Ciclo financeiro global** | Fatores globais (Fed, VIX, dólar) dominam fluxos e preços em emergentes: "dilema, não trilema" | Rey (2013); Miranda-Agrippino & Rey (2020) | Beta do BRL ao fator global; hedge condicionado ao regime global |
+| **PK (Minsky aplicado ao câmbio)** | Câmbio como preço de ativo, governado por preferência pela liquidez internacional e fragilidade das posições | Harvey (2009); Kaltenbrunner (2015, *JPKE*) | Atenção a posições alavancadas de não residentes e ao cupom cambial |
+| **Estruturalista/hierarquia monetária** | Moeda periférica é pró-cíclica e exige prêmio; financeirização subordinada | Cohen (1998); De Conti, Prates & Plihon (2014); Kaltenbrunner & Painceira (2015) | Choques globais atingem o BRL de forma assimétrica; reservas como seguro |
+| **Novo-desenvolvimentismo** | Tendência à sobreapreciação cíclica; doença holandesa; câmbio "industrial" × "corrente" | Bresser-Pereira (2008; 2010) | Câmbio de equilíbrio de longo prazo acima do de mercado em booms de commodities |
+| **Thirlwall** | No longo prazo, o crescimento ajusta-se à restrição de BP | Thirlwall (1979) | Déficit em conta corrente persistente acima do financiável por IDP é sinal de alerta |
+| **Marxista** | Dólar como dinheiro mundial e instrumento de poder; troca desigual | Lapavitsas (2013); Norfield (2016, *The City*) | Hierarquia como estrutura, não anomalia |
+| **Institucionalista** | Hegemonia do dólar como rede institucional; Fed como emprestador de última instância global | Tooze (2018, *Crashed*); *swap line* Fed–BCB de US$ 60 bi (mar/2020) | Disponibilidade de linhas e da rede de segurança muda a cauda |
+
+#### 13.3.4 Especificidades brasileiras
+- **BRL como moeda de commodities e de carry**: sensível a termos de troca (minério, soja, petróleo), à China e ao diferencial de juros; alta liquidez relativa faz do BRL um *proxy hedge* de emergentes.
+- **Prêmio fiscal idiossincrático**: episódios em que alta de juros e depreciação ocorrem juntas (2002, 2015, dez/2024) sugerem **canal de risco/dominância** (Blanchard, 2004) em vez do canal UIP normal.
+- **Reservas elevadas e dívida pública majoritariamente em reais**: reduzem o risco de crise cambial clássica (1999/2002); o risco migrou para o **prêmio da curva** e para o "pecado original redux" (não residentes em títulos locais transmitem o risco cambial: Carstens & Shin, 2019).
+- **Ferramentas do BCB**: swaps (oferta de hedge), linhas com recompra, venda à vista (dez/2024: 14 intervenções no mês, com dólar a R$ 6,30 no intradia em 19/12).
+- **Dados**: fluxo cambial semanal (BCB, comercial × financeiro), posição dos bancos, balanço de pagamentos mensal, IDP × déficit em transações correntes.
+
+---
+
+### 13.4 Crédito e ciclo financeiro
+
+#### 13.4.1 Teorias por escola
+| Escola | Mecanismo | Referências | Indicador-chave |
+|---|---|---|---|
+| **Mainstream estrutural** | Ação = call sobre os ativos da firma; spread = f(alavancagem, volatilidade); *credit spread puzzle* | Merton (1974); Huang & Huang (2012) | Distância ao default |
+| **Fricções financeiras** | Acelerador financeiro; prêmio de financiamento externo | Bernanke, Gertler & Gilchrist (1999); Gilchrist & Zakrajšek (2012, *AER*: **excess bond premium**) | EBP / spreads ajustados |
+| **Ciclo financeiro (BIS)** | Ciclos de crédito e preços de imóveis mais longos que o ciclo de negócios | Borio (2014, *JBF*); Drehmann, Borio & Tsatsaronis (2012) | **Hiato crédito/PIB**; índice de serviço da dívida (DSR) |
+| **Boom → crise** | Crescimento rápido do crédito prevê crises e baixo crescimento | Schularick & Taylor (2012); Mian & Sufi (2014, *House of Debt*); Mian, Sufi & Verner (2017) | Variação do crédito às famílias/PIB |
+| **Sentimento** | Spreads comprimidos preveem reversão | López-Salido, Stein & Zakrajšek (2017) | Spreads abaixo da média + emissão de baixa qualidade |
+| **Ciclo de alavancagem** | Margens e *haircuts* pró-cíclicos | Geanakoplos (2010) | Margens/haircuts em repo e derivativos |
+| **Minsky** | Hedge → especulativo → Ponzi; "a estabilidade é desestabilizadora" | Minsky (1986); Kindleberger (1978) | Parcela de firmas com cobertura de juros < 1 ("zumbis": Banerjee & Hofmann, 2018) |
+| **Marxista** | Crédito acelera a sobreacumulação; capital fictício desvaloriza na crise; expropriação financeira das famílias | Marx (Livro III); Harvey (1982); Lapavitsas (2013) | Endividamento das famílias, juros/renda; lucratividade × dívida |
+| **Institucionalista** | Inovação financeira e *shadow banking* como resposta à regulação; ciclos regulatórios | Pozsar et al. (2010); Minsky (1996, *money manager capitalism*) | Crescimento de veículos fora do perímetro bancário |
+| **Evolucionário (Perez)** | Frenesi financeiro na fase de instalação de uma revolução tecnológica | Perez (2002) | Valuations e crédito concentrados no setor-paradigma |
+| **Estruturalista/periferia** | Financiamento externo pró-cíclico; *sudden stops*; pecado original | Calvo (1998); Eichengreen & Hausmann (1999) | Dívida externa corporativa, descasamento cambial |
+
+#### 13.4.2 Mecânica do crédito no Brasil
+- **Estrutura:** sistema bancário concentrado; **crédito direcionado (~42% do saldo em fev/2025)**: rural (Plano Safra), habitacional (SBPE/FGTS), BNDES (**TLP** desde 2018); consignado (inclusive o consignado privado, que ganhou tração em 2025). Implicação: transmissão monetária **parcial** e assimétrica entre segmentos.
+- **Mercado de capitais:** debêntures (incentivadas, Lei 12.431/2011, isentas de IR para pessoas físicas; **debêntures de infraestrutura**, Lei 14.801/2024, com benefício ao emissor); CRI/CRA (lastros restringidos pela Res. CMN 5.118/2024); FIDCs; notas comerciais.
+- **Convenções de remuneração:**
+```
+CDI + s (spread composto):   fator = Π_k (1 + DI_k)^(1/252) · (1 + s)^(du/252)
+% do CDI (p):                fator = Π_k [ 1 + p · ((1 + DI_k)^(1/252) − 1) ]
+IPCA + s:                    spread sobre a NTN-B de duration equivalente
+Gross-up de isenção (aprox.): spread tributável equivalente ≈ s_isento / (1 − alíquota de IR)
+Perda esperada:              EL = PD · LGD · EAD ;  spread ≈ PD · LGD + prêmio de risco + prêmio de liquidez
+```
+- **Eventos de crédito de referência:** Americanas (jan/2023: inconsistências contábeis → recuperação judicial; reprecificação do crédito privado e fechamento temporário do mercado primário); Light (2023); onda de recuperações judiciais no agronegócio (2024–25) após o boom de preços de 2021–22 — ilustração minskyana setorial.
+- **Indicadores:** saldo e concessões, inadimplência > 90 dias, **ICC** e spread bancário (BCB/SGS); **comprometimento de renda** e endividamento das famílias (BCB); **REF** (semestral) e testes de estresse; **Pesquisa Trimestral de Condições de Crédito** (BCB; análogo ao SLOOS do Fed); spreads do **IDA** (ANBIMA); pedidos de recuperação judicial (Serasa); impulso de crédito (Biggs, Mayer & Pick, 2010).
+- **Armadilha:** aplicar mecanicamente o **hiato crédito/PIB** (guia do Basileia III para o colchão contracíclico: ativação acima de 2 p.p., máximo em 10 p.p.) a economias em aprofundamento financeiro estrutural — parte do crescimento do crédito é tendência, não bolha.
+
+---
+
+### 13.5 Ponte global: Fed, Treasuries e dólar → Brasil
+| Canal global | Variável observável | Ativo brasileiro afetado | Leitura por escola |
+|---|---|---|---|
+| **Juro real e prêmio de prazo dos EUA** | TIPS 10a; prêmio ACM (NY Fed); MOVE | DI longo, NTN-B longa | Mainstream: arbitragem de prêmio de prazo; PK: hierarquia (periferia importa o prêmio) |
+| **Trajetória do Fed** | Fed funds futures, *dots* | Diferencial de juros, carry, BRL | Mainstream: UIP + prêmio; estruturalista: margem de manobra limitada da periferia |
+| **Dólar e apetite global ao risco** | DXY, VIX, spreads HY dos EUA | BRL, CDS, spreads de crédito externo | Ciclo financeiro global (Rey); Minsky global |
+| **China e commodities** | Minério, soja, petróleo; dados chineses | Termos de troca → BRL, inflação de alimentos/combustíveis, crédito agro | Estruturalista (termos de troca, doença holandesa); Thirlwall |
+| **Fluxos de portfólio** | EPFR; investidores não residentes em títulos locais | Curva local, BRL | Pecado original redux (Carstens & Shin); financeirização subordinada |
+| **Rede de segurança do dólar** | *Swap lines*, FIMA repo | Cauda do BRL em estresses globais | Institucionalista (Tooze); marxista (poder do dólar) |
+
+---
+
+### 13.6 Regimes e implicações de posicionamento (Brasil)
+
+> Para cada regime: **sinais**, **diagnósticos concorrentes**, **implicações analíticas** por classe e **gatilhos de mudança de visão**. "Implicação" indica a direção que o regime favorece em termos relativos, não uma recomendação.
+
+#### R1 — Desinflação crível sob aperto
+- **Sinais:** Focus convergindo à meta no horizonte relevante; BEI curto e longo em queda; juro real ex ante alto e estável; BRL estável ou apreciando; CDS estável; cortes precificados (curva invertida na parte curta).
+- **Diagnósticos:** NK — credibilidade ancorando expectativas; PK/sraffiano — desinflação via câmbio e reversão de alimentos/commodities, com custo real e fiscal do juro alto; institucionalista — ganho de credibilidade institucional.
+- **Implicações:** juros — favorece receber pré intermediário (*bull steepening* quando os cortes se aproximam); inflação — pré tende a superar NTN-B (BEI cai); câmbio — carry favorável com volatilidade baixa; crédito — carry em CDI+ com spreads estáveis.
+- **Gatilhos:** surpresa em serviços subjacentes; ruído fiscal; choque global (R3).
+
+#### R2 — Prêmio fiscal / risco de desancoragem
+- **Sinais:** **alta de juros acompanhada de depreciação**; CDS em alta; *bear steepening* (vértices longos sobem mais); BEI longo em alta; Focus de 2–3 anos acima da meta; deságio crescente nas LFT; Tesouro encurtando prazos e elevando a parcela pós-fixada nos leilões.
+- **Diagnósticos:** mainstream — **dominância fiscal** (Blanchard, 2004): juro maior eleva o risco de default, deprecia o câmbio e alimenta a inflação; Lara Resende/TFNP — juro alto agrava o canal fiscal; PK/MMT — dívida em moeda própria: o "prêmio" é convenção e escolha de política, não restrição de solvência; marxista/kaleckiano — disciplina do mercado de títulos sobre a política ("confiança", Kalecki, 1943); estruturalista — prêmio de periferia amplificado.
+- **Implicações:** juros — inclinação positiva tende a aumentar (posições *steepener*) e a parte longa embute prêmio; inflação — NTN-B tende a superar pré (BEI sobe); câmbio — hedge e opções ganham valor relativo; crédito — encurtar duration, priorizar qualidade, pós-fixado (LFT, CDI) relativamente defensivo.
+- **Gatilhos de reversão:** pacote fiscal crível, sinal de agências de rating, intervenção cambial eficaz, recompras do Tesouro, BRL voltando a se mover com os pares.
+
+#### R3 — Choque externo de aversão ao risco
+- **Sinais:** VIX e DXY em alta; juro real e prêmio de prazo dos EUA em alta; saída de fluxo de emergentes; **BRL depreciando junto com os pares** (MXN, CLP, ZAR, COP); commodities em queda.
+- **Diagnósticos:** ciclo financeiro global (Rey); hierarquia monetária (PK/estruturalista); hegemonia do dólar (institucionalista/marxista).
+- **Implicações:** câmbio — hedge; juros — prêmio de prazo global contamina o longo; o BCB pode reagir via câmbio (swaps) em vez da Selic; crédito — spreads abrem com defasagem, emissões externas travam.
+- **Gatilhos:** *swap lines*/Fed reagindo; estabilização do VIX; diferencial de juros volta a dominar.
+
+#### R4 — Boom de termos de troca
+- **Sinais:** índice de termos de troca em alta; melhora da conta corrente; BRL apreciando; desinflação de comercializáveis; crédito agro forte.
+- **Diagnósticos:** mainstream — choque positivo de riqueza; estruturalista/novo-desenvolvimentista — **doença holandesa** e sobreapreciação; Thirlwall — restrição externa relaxa temporariamente; marxista — renda da terra.
+- **Implicações:** câmbio — carry e BRL favorecidos; juros — receber (desinflação); crédito — setores ligados a commodities fortes, mas **pró-cíclicos** (a reversão dos preços pode gerar ondas de inadimplência/RJ, como no agro em 2024–25).
+- **Gatilhos:** queda dos preços de commodities, desaceleração chinesa.
+
+#### R5 — Reversão do ciclo de crédito (fase minskyana)
+- **Sinais:** inadimplência em alta; comprometimento de renda elevado; pedidos de RJ em alta; spreads abrindo; condições de crédito mais restritivas (PTCC); concessões em queda; juro real alto por período prolongado.
+- **Diagnósticos:** mainstream — acelerador financeiro, EBP; PK — Minsky: juro alto prolongado converte posições hedge em especulativas/Ponzi; marxista — desvalorização do capital fictício; institucionalista — papel das regras de RJ, garantias e CPR.
+- **Implicações:** crédito — rotação para qualidade, prazos curtos, tranches sênior, exigência de prêmio maior; juros — receber a parte longa (desaceleração → cortes); câmbio — ambíguo (depende de R2/R3).
+- **Gatilhos:** estabilização da inadimplência; início dos cortes; reabertura do primário.
+
+#### R6 — Afrouxamento e recuperação
+- **Sinais:** cortes da Selic; juro real em queda; impulso de crédito positivo; spreads comprimindo; BEI estável.
+- **Diagnósticos:** NK — r abaixo de r\* fecha o hiato; PK — recuperação liderada pela demanda autônoma; Minsky — início do próximo ciclo (a bonança corrói margens); marxista — recomposição da lucratividade após a desvalorização.
+- **Implicações:** juros — *bull steepening* no início; câmbio — carry menor reduz o suporte ao BRL; crédito — compressão de spreads (atenção ao **sentimento**: spreads comprimidos preveem reversões).
+- **Gatilhos:** reaceleração de serviços; expectativas acima da meta; fiscal.
+
+---
+
+### 13.7 Testes discriminantes (qual mecanismo está operando?)
+
+| # | Observação | Se A → | Se B → |
+|---|---|---|---|
+| 1 | Reação do BRL a uma alta surpresa da Selic | Aprecia → **canal UIP normal** (NK) | Deprecia → **canal de risco/dominância fiscal** (Blanchard, 2004) |
+| 2 | BRL vs cesta de pares emergentes | Move-se com os pares → **choque global** (R3) | Desempenho pior que os pares → **idiossincrático/fiscal** (R2) |
+| 3 | Inclinação da curva após Copom duro | *Flattening* → credibilidade | *Bear steepening* → prêmio de prazo/fiscal |
+| 4 | BEI curto × longo | Ambos sobem → choque de inflação corrente | Curto estável, longo sobe → **desancoragem de longo prazo** |
+| 5 | Desinflação por grupos | Concentrada em industriais/alimentos com BRL forte → **canal cambial** (leitura sraffiana) | Serviços subjacentes desacelerando → **canal de demanda/hiato** (NK) |
+| 6 | Decomposição do deflator (lucros unitários × custo do trabalho × importados) | Lucros unitários puxam → **inflação de vendedores/conflito** (Weber & Wasner; FMI, 2023) | Salários puxam → hiato no mercado de trabalho / espiral salarial |
+| 7 | Spreads × inadimplência | Spreads abrem sem inadimplência → **prêmio de liquidez/sentimento** | Spreads abrem com inadimplência → **deterioração fundamental** (Minsky) |
+| 8 | Cupom cambial × SOFR | Diferença sobe → **escassez de dólar onshore** (fluxo, posição dos bancos) | Estável → estresse concentrado no spot/NDF |
+| 9 | Leilões do Tesouro | Prazo médio e prefixados mantidos → demanda saudável | Encurtamento e mais LFT → **estresse de rolagem** |
+| 10 | CDS × diferencial de juros | Diferencial sobe junto com o CDS → risco soberano | Diferencial sobe sem CDS → prêmio de moeda/inflação |
+
+---
+
+### 13.8 Painel de monitoramento
+
+| Variável | Fonte | Frequência | Para que serve | Escola mais sensível |
+|---|---|---|---|---|
+| Selic, comunicado e ata do Copom | BCB | ~45 dias | Função de reação, *guidance* | NK |
+| Focus (IPCA, Selic, câmbio, PIB por horizonte) | BCB | Semanal | Ancoragem de expectativas | NK / convencionalista |
+| RPM (projeções, hiato, horizonte relevante) | BCB | Trimestral | Modelo do BC | NK |
+| IPCA, IPCA-15, núcleos, difusão, serviços subjacentes | IBGE / BCB | Mensal | Composição da inflação | Todas (§13.2.5) |
+| Curva DI1, DAP, taxas indicativas NTN-B/LTN, BEI | B3 / ANBIMA | Diária | Copom implícito, prêmio, BEI | NK / PK |
+| PTAX, fluxo cambial, posição dos bancos, intervenções | BCB | Diária/semanal | Pressão cambial | Estruturalista / PK |
+| CDS 5a, EMBI, cupom cambial | Mercado / B3 | Diária | Risco-país vs risco-moeda | Estruturalista |
+| DBGG, resultado primário, PAF/RMD, leilões | BCB / Tesouro | Mensal / semanal | Sustentabilidade e rolagem | NK / MMT (divergem na leitura) |
+| Saldo, concessões, inadimplência, ICC, spreads | BCB (SGS) | Mensal | Ciclo de crédito | Minsky / BIS |
+| Comprometimento de renda, endividamento das famílias | BCB | Mensal | Fragilidade das famílias | Minsky / marxista |
+| REF e testes de estresse | BCB | Semestral | Risco sistêmico | Minsky / institucionalista |
+| Pesquisa Trimestral de Condições de Crédito | BCB | Trimestral | Oferta de crédito | Fricções financeiras |
+| Spreads IDA, emissões primárias | ANBIMA | Diária/mensal | Mercado de capitais | Sentimento (López-Salido et al.) |
+| Pedidos de RJ | Serasa | Mensal | Defaults corporativos | Minsky |
+| PNAD Contínua, CAGED, rendimento real | IBGE / MTE | Mensal | Hiato e conflito distributivo | NK / PK / marxista |
+| Termos de troca, commodities, China | Funcex / mercado | Mensal/diária | Choques externos | Estruturalista |
+| TIPS, prêmio ACM, DXY, VIX, MOVE, Fed funds futures | Mercado / NY Fed | Diária | Ponte global | Ciclo financeiro global |
+
+---
+
+### 13.9 Linha do tempo de estresses brasileiros (leitura por escola)
+
+| Episódio | O que aconteceu | Leitura mainstream | Leitura heterodoxa |
+|---|---|---|---|
+| **2002** | Prêmio eleitoral: CDS e câmbio disparam, rolagem curta | Equilíbrios múltiplos e dominância fiscal (Blanchard, 2004) | Hierarquia monetária e *sudden stop* (PK/estruturalista) |
+| **2008** | Lehman: fuga de dólares, crédito paralisado | Choque externo; resposta via swaps, compulsórios, liquidez | Política anticíclica e crédito público validam o PK (Minsky: "Big Bank, Big Government") |
+| **2013** | *Taper tantrum*; Brasil entre os "Fragile Five" | Vulnerabilidade de conta corrente | Ciclo financeiro global e financeirização subordinada |
+| **2015–16** | Perda do grau de investimento (S&P set/2015; Fitch dez/2015; Moody's fev/2016); recessão | Deterioração fiscal e Nova Matriz | Austeridade pró-cíclica em recessão (§10.2 B6) |
+| **2020** | Covid: Selic a 2%; *swap line* do Fed; EC 106/2020 autoriza compras de títulos pelo BCB | Política contracíclica excepcional | Validação das finanças funcionais (PK/MMT) |
+| **2021–22** | Aperto de 2% para 13,75% | Ação precoce preserva a credibilidade | Inflação de custos/oferta; juros pouco eficazes sobre a causa |
+| **2023** | Americanas: choque no crédito privado | Risco de governança/contábil | Fragilidade minskyana e opacidade (institucionalista) |
+| **dez/2024** | Estresse fiscal: dólar a R$ 6,30 no intradia; Copom +100 bp (12,25%) com *guidance* de mais duas altas de 100 bp; 14 intervenções do BCB no mês | Dominância fiscal e credibilidade | Convenção de mercado e disciplina financeira sobre a política fiscal |
+| **2025** | Selic a 15% (pico do ciclo) | Desancoragem exige juro real muito alto | Custo fiscal/distributivo; canal cambial |
+| **2026** | Cinco cortes de 25 bp (mar–set) até 13,75%; pausa em nov/2026 (retrato da imprensa — conferir no BCB) | Afrouxamento gradual com expectativas acima da meta | Juro real ainda muito acima do neutro estimado |
+
+---
+
+### 13.10 Referências da camada de finanças
+
+**Estrutura a termo e política monetária:** Culbertson (1957); Modigliani & Sutch (1966); Cochrane & Piazzesi (2005, *AER*); Adrian, Crump & Moench (2013, *JFE*); Vayanos & Vila (2021, *Econometrica*); Akram & Das (Levy Institute, vários WPs); Barth & Ramey (2001); Ravenna & Walsh (2006); Blanchard (2004).
+**Câmbio:** Meese & Rogoff (1983); Fama (1984); Rogoff (1996); Obstfeld & Rogoff (2000); Brunnermeier, Nagel & Pedersen (2008); Rey (2013); Miranda-Agrippino & Rey (2020); Cohen (1998); Harvey (2009); Kaltenbrunner (2015); De Conti, Prates & Plihon (2014); Carstens & Shin (2019); Tooze (2018).
+**Crédito e ciclo financeiro:** Merton (1974); Minsky (1986); Kindleberger (1978); Bernanke, Gertler & Gilchrist (1999); Geanakoplos (2010); Pozsar et al. (2010); Drehmann, Borio & Tsatsaronis (2012); Gilchrist & Zakrajšek (2012); Schularick & Taylor (2012); Huang & Huang (2012); Borio (2014); Mian & Sufi (2014); Mian, Sufi & Verner (2017); López-Salido, Stein & Zakrajšek (2017); Banerjee & Hofmann (2018); Calvo (1998); Eichengreen & Hausmann (1999).
+**Manuais de mercado brasileiro:** documentação de metodologia da ANBIMA (precificação de títulos públicos e índices), especificações de contratos da B3 (DI1, DAP, DDI, FRC, DOL/WDO), manuais do Tesouro Nacional (títulos públicos, PAF, RMD).
+
+---
+
 ## Apêndice A — Log do autoresearch
 
 ### Iteração 1 — Fundação (2026-11-20)
@@ -1138,3 +1454,9 @@ Ver §4.4-A e §4.4-B. Dimensão interescolas: **Sraffianos** (Steedman) × **ma
 1. **Verificação:** referências canônicas foram conferidas contra conhecimento consolidado; itens recentes e factuais (Nobel 2024/2025, edições de 2022–2025, FMI 2023, Acemoglu 2025, conjuntura brasileira) foram conferidos por pesquisa. Algumas datas de teses brasileiras (Tavares, Cardoso de Mello) seguem a convenção "defesa/publicação" e podem variar entre fontes.
 2. **Conjuntura** (§10.1) envelhece rápido: atualizar antes de responder perguntas sobre o presente.
 3. **Lacunas para futuras iterações:** escola austríaca e monetarismo como contrapontos completos; economia feminista e ecológica como seções próprias; pensamento econômico chinês/asiático (Estado desenvolvimentista, "socialismo de mercado"); séries de dados de referência (taxa de lucro, parcela salarial, Selic real) para o Brasil; mais modelos SFC aplicados.
+
+### Parte II — Camada técnico-operacional de finanças (2026-11-20, passada única)
+**Escopo escolhido:** foco no Brasil com ponte global; juros e inflação, câmbio e risco-país, crédito e ciclo financeiro; arcabouço com implicações de posicionamento por regime.
+**Feito:** §13 — tradução teoria → preço por escola (§13.1, com convergências mainstream ↔ heterodoxia); instrumentos, convenções e fórmulas de juros (DI1, LTN, NTN-F, NTN-B, LFT, DAP; forward, Copom implícito, DV01, BEI, carry/roll-down), teorias da estrutura a termo por escola, leitura do Copom por escola, decomposição da inflação para o investidor; câmbio (instrumentos, paridade coberta onshore e cupom cambial, UIP e carry, teorias por escola, especificidades do BRL); crédito (teorias por escola, mecânica brasileira, convenções CDI+/% CDI/IPCA+, eventos e indicadores); ponte global; **6 regimes** com sinais, diagnósticos concorrentes, implicações e gatilhos; **10 testes discriminantes**; painel de monitoramento; linha do tempo de estresses 2002–2026; referências.
+**Verificado por pesquisa:** RPM substituiu o Relatório de Inflação em 2025 (horizonte relevante ~6 trimestres); crédito direcionado ≈ 42% do saldo (fev/2025, cálculo sobre dados do BCB: R$ 2,7 tri de R$ 6,487 tri); dez/2024 (Copom +100 bp para 12,25%; dólar a R$ 6,30 no intradia em 19/12; 14 intervenções no mês); trajetória da Selic em 2026 (15% → 13,75% em cinco cortes de 25 bp; pausa em nov/2026).
+**Limitações:** convenções de mercado (ANBIMA/B3/Tesouro) devem ser conferidas nos manuais vigentes antes de uso em precificação; números de conjuntura são retratos datados; equities não incluídas por escolha de escopo.
